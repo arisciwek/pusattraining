@@ -8,13 +8,16 @@ Training detail pages at `/pelatihan/<slug>/` currently emit only `BreadcrumbLis
 
 - Emit one deterministic JSON-LD graph per published training detail page.
 - Use `Course` as the primary entity, with `WebPage`, `Organization`, and `BreadcrumbList` as supporting nodes.
-- Derive `CourseInstance` nodes from real schedules linked by `trainingSlug`.
+- Keep `Organization` complete on every training page regardless of any batch status; never emit a partial organization.
+- Derive one `CourseInstance` from every related schedule linked by `trainingSlug`, including completed, postponed, and cancelled batches. Do not prune nodes because a batch is no longer active.
+- Convey each schedule's real state with a companion `Event` node carrying `eventStatus`, so the graph stays complete and truthful.
 - Derive optional nodes from the blocks actually rendered on the page, so adding or removing a block changes the graph automatically.
 - Keep all values factual: no invented price, capacity, venue, availability, or certification claim.
 
 ## Non-goals
 
 - No schema for category pages under `/pelatihan/<category>/`.
+- No status-based pruning of `Organization`, `Course`, or `CourseInstance` nodes.
 - No manual `schema` block or hand-written JSON-LD in Markdown frontmatter.
 - No change to article, homepage, schedule, or service structured data.
 - No deploy or vhost change in this spike.
@@ -37,8 +40,9 @@ Training detail pages at `/pelatihan/<slug>/` currently emit only `BreadcrumbLis
 
 - New pure helper `src/lib/training-structured-data.ts` exporting `trainingPageJsonLd({ training, schedules, blocks, canonicalUrl })`.
 - Always emit: `Organization`, `Course`, `WebPage`, `BreadcrumbList`. `WebPage.mainEntity` references the `Course` `@id`.
-- `Course` uses the canonical URL plus `#course` as `@id`; fields come only from training data (`title`, `description`, `image`, `language`).
-- `CourseInstance` is emitted only for schedules passing `isMainSiteSchedule` with status `scheduled` or `ongoing`; `completed`, `postponed`, and `cancelled` batches are not presented as available offerings. `courseMode`, `startDate`, `endDate`, `location`, and `offers` are added only when the underlying schedule fields exist.
+- `Organization` is always complete, built from `ORGANIZATION` in `src/lib/site.ts` plus `CONTACT_PHONE_E164`: `name`, `alternateName`, `legalName`, `url`, `email`, `telephone`, `taxID`, `identifier`, and a `PostalAddress` derived from the configured address. Never emit a partial organization.
+- `Course` uses the canonical URL plus `#course` as `@id`; fields come only from training data (`title`, `description`, `image`, `language`). Status of any batch never removes these fields.
+- Every schedule passing `isMainSiteSchedule` produces a `CourseInstance`, whatever its `status`. Add `courseMode`, `startDate`, `endDate`, and `location` when the source fields exist. Add a companion `Event` with `eventStatus`: `cancelled → EventCancelled`, `postponed → EventPostponed`, everything else → `EventScheduled`.
 - `FAQPage` is emitted only when a `training-faq` block is present; its `mainEntity` is built from that block's `items`. No FAQ rich-result promise is made.
 - `/pelatihan/[slug].astro` calls the helper only for `kind === 'training'` and installs the result through `Fragment slot="head"`.
 - Tests live in `scripts/training-structured-data.test.mjs` and cover the main entity, schedule filtering, and block-driven FAQ inclusion.
