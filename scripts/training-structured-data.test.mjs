@@ -3,7 +3,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 
 import { trainingPageJsonLd } from '../src/lib/training-structured-data.ts';
-import { ORGANIZATION } from '../src/lib/site.ts';
+import { DEFAULT_EVENT_LOCATION, ORGANIZATION } from '../src/lib/site.ts';
 import { CONTACT_PHONE_E164 } from '../src/lib/contact.ts';
 
 const canonicalUrl = 'https://pusattrainingk3.com/pelatihan/operator-forklift/';
@@ -176,11 +176,25 @@ test('missing optional fields omit keys but never nodes', () => {
 
   const instance = nodeOf(graph, 'CourseInstance')[0];
   assert.ok(!('courseMode' in instance));
-  assert.ok(!('location' in instance));
 
   assert.equal(nodeOf(graph, 'Organization').length, 1);
   assert.equal(nodeOf(graph, 'CourseInstance').length, 1);
   assert.equal(nodeOf(graph, 'Event').length, 1);
+});
+
+test('events without a venue use the configured default location', () => {
+  const graph = trainingPageJsonLd({
+    training: trainingFixture(),
+    schedules: [scheduleFixture('scheduled', 'offline', { delivery: undefined, venue: undefined })],
+    blocks: [],
+    canonicalUrl,
+  })['@graph'];
+
+  const event = nodeOf(graph, 'Event')[0];
+  assert.equal(event.location['@type'], 'Place');
+  assert.equal(event.location.name, DEFAULT_EVENT_LOCATION.name);
+  assert.equal(event.location.address.addressLocality, DEFAULT_EVENT_LOCATION.city);
+  assert.equal(event.location.address.addressCountry, DEFAULT_EVENT_LOCATION.countryCode);
 });
 
 test('FAQPage follows the presence of the training-faq block', () => {

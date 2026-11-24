@@ -1,7 +1,7 @@
 import type { CollectionEntry } from 'astro:content';
 import type { TrainingDetailBlock } from '../blocks/types.ts';
 import { CONTACT_PHONE_E164 } from './contact.ts';
-import { getScheduleHref } from './schedule-utils.ts';
+import { getScheduleHref, getScheduleVenue } from './schedule-utils.ts';
 import { ORGANIZATION } from './site.ts';
 
 type ScheduleEntry = CollectionEntry<'schedules'>;
@@ -54,7 +54,7 @@ export function trainingPageJsonLd({ training, schedules, blocks, canonicalUrl }
   // conveyed by Event.eventStatus, never by removing the node.
   const instances = schedules.map((schedule) => {
     const data = schedule.data;
-    const location = placeFromVenue(data.venue);
+    const location = placeFromVenue(getScheduleVenue(schedule.data));
     return {
       '@type': 'CourseInstance',
       '@id': `${canonicalUrl}#course-instance-${data.slug}`,
@@ -69,7 +69,7 @@ export function trainingPageJsonLd({ training, schedules, blocks, canonicalUrl }
 
   const events = schedules.map((schedule) => {
     const data = schedule.data;
-    const location = placeFromVenue(data.venue);
+    const location = placeFromVenue(getScheduleVenue(schedule.data));
     return {
       '@type': 'Event',
       '@id': `${canonicalUrl}#event-${data.slug}`,
