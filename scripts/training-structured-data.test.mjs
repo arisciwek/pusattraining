@@ -140,11 +140,13 @@ test('every status still yields a CourseInstance and a truthful Event', () => {
   const instances = nodeOf(graph, 'CourseInstance');
   assert.equal(instances.length, 5);
   for (const instance of instances) {
-    assert.deepEqual(instance.course, { '@id': courseId });
+    assert.ok(!('course' in instance), 'course is not a valid CourseInstance property');
     assert.ok(instance.startDate);
     assert.ok(instance.endDate);
     assert.ok(instance.url);
   }
+  const course = nodeOf(graph, 'Course')[0];
+  assert.deepEqual(course.hasCourseInstance, instances.map((instance) => ({ '@id': instance['@id'] })));
 
   const modes = Object.fromEntries(instances.map((instance) => [instance.name, instance.courseMode]));
   assert.equal(modes['Pelatihan Operator Forklift — scheduled'], 'inPerson');

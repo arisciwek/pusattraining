@@ -59,7 +59,6 @@ export function trainingPageJsonLd({ training, schedules, blocks, canonicalUrl }
       '@type': 'CourseInstance',
       '@id': `${canonicalUrl}#course-instance-${data.slug}`,
       name: data.title,
-      course: { '@id': courseId },
       startDate: data.startDate,
       endDate: data.endDate,
       url: new URL(getScheduleHref(schedule, training.trainingSlug), ORGANIZATION.url).href,
