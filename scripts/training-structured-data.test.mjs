@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 
 import { trainingPageJsonLd } from '../src/lib/training-structured-data.ts';
@@ -204,4 +205,24 @@ test('FAQPage follows the presence of the training-faq block', () => {
     canonicalUrl,
   })['@graph'];
   assert.equal(nodeOf(withoutFaq, 'FAQPage').length, 0);
+});
+
+test('built training pages carry one Course graph; category pages carry none', (context) => {
+  const trainingPage = 'dist/pelatihan/operator-forklift/index.html';
+  const categoryPage = 'dist/pelatihan/higiene-industri/index.html';
+  if (!existsSync(trainingPage) || !existsSync(categoryPage)) {
+    context.skip('build output not present yet');
+    return;
+  }
+
+  const courseGraphs = (file) => {
+    const html = readFileSync(file, 'utf8');
+    const scripts = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)];
+    return scripts
+      .map((match) => JSON.parse(match[1]))
+      .filter((data) => Array.isArray(data['@graph']) && data['@graph'].some((node) => node['@type'] === 'Course'));
+  };
+
+  assert.equal(courseGraphs(trainingPage).length, 1);
+  assert.equal(courseGraphs(categoryPage).length, 0);
 });

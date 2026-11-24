@@ -8,7 +8,8 @@ import TrainingDetailRenderer from '../../blocks/training/TrainingDetailRenderer
 import type { PageBlock, TrainingDetailBlock } from '../../blocks/types';
 import { isMainSiteSchedule } from '../../lib/schedule-utils';
 import { validateContentRelations } from '../../lib/validate-content';
-import { COMPANY_NAME } from '../../lib/site';
+import { trainingPageJsonLd } from '../../lib/training-structured-data.ts';
+import { COMPANY_NAME, COMPANY_URL } from '../../lib/site';
 
 const trainings = await getCollection('trainings', ({ data }) => !data.draft);
 const schedules = await getCollection('schedules', isMainSiteSchedule);
@@ -67,8 +68,19 @@ const categoryTrainingCards = relatedTrainings.map((training) => ({
   image: training.data.image,
   imageAlt: training.data.title,
 }));
+const structuredData = kind === 'training'
+  ? trainingPageJsonLd({
+      training: entry.data,
+      schedules: relatedSchedules,
+      blocks: trainingBlocks,
+      canonicalUrl: new URL(`/pelatihan/${entry.data.slug}/`, Astro.site ?? new URL(COMPANY_URL)).href,
+    })
+  : undefined;
 ---
 <SiteLayout title={title} description={description} footerDescription={footerDescription}>
+  <Fragment slot="head">
+    {structuredData && <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />}
+  </Fragment>
   <section class="training-detail py-12 sm:py-16">
     <Container>
       <Breadcrumb items={[
