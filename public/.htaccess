@@ -1,70 +1,149 @@
-# =====================================================================
-# .htaccess untuk pusattrainingk3.com (Apache / cPanel)
-# Berbasis pola damkar, disesuaikan dengan output build Astro (dist/).
-# =====================================================================
-AddDefaultCharset utf-8
-Options -Indexes
-DirectoryIndex index.html
-ErrorDocument 404 /404.html
-
-<IfModule mod_mime.c>
-  AddType application/manifest+json .webmanifest
-  AddType application/json .json
-  AddType font/woff2 .woff2
-</IfModule>
+  # BEGIN LEGACY REDIRECTS
+  # Dihasilkan oleh scripts/generate-htaccess-redirects.mjs dari
+  # docs/LEGACY-REDIRECT-MAP.csv. JANGAN diedit manual.
+  # Regenerate: npm run redirects:generate
+  RewriteRule ^12314-2/?$ /pelatihan/training-emergency-response-plan/ [R=301,L]
+  RewriteRule ^about-us/?$ /tentang/ [R=301,L]
+  RewriteRule ^about/?$ /tentang/ [R=301,L]
+  RewriteRule ^ahli-k3/?$ /pelatihan/ahli-k3/ [R=301,L]
+  RewriteRule ^ahli-k3/ahli-k3-lingkungan/?$ /pelatihan/lingkungan-energi/ [R=301,L]
+  RewriteRule ^ahli-k3/ahli-k3-pesawat-tenaga-produksi/?$ /pelatihan/pesawat-uap-bejana-tekan/ [R=301,L]
+  RewriteRule ^ahli-k3/ahli-k3-umum/?$ /pelatihan/ahli-k3-umum/ [R=301,L]
+  RewriteRule ^ahli-k3/k3-ruang-terbatas/?$ /pelatihan/ruang-terbatas/ [R=301,L]
+  RewriteRule ^ahli-k3/pelatihan-k3-umum-slta/?$ /pelatihan/ahli-k3-umum/ [R=301,L]
+  RewriteRule ^ahli-k3/training-ahli-k3-kimia/?$ /pelatihan/ahli-k3-kimia/ [R=301,L]
+  RewriteRule ^ahli-k3/training-ahli-k3-konstruksi/?$ /pelatihan/ahli-muda-k3-konstruksi/ [R=301,L]
+  RewriteRule ^ahli-k3/training-ahli-k3-listrik/?$ /pelatihan/ahli-k3-listrik/ [R=301,L]
+  RewriteRule ^ahli-k3/training-ahli-k3-migas/?$ /pelatihan/training-ahli-k3-migas/ [R=301,L]
+  RewriteRule ^ahli-k3/training-ahli-k3-pemadam-kebakaran/?$ /pelatihan/kebakaran-emergency/ [R=301,L]
+  RewriteRule ^ahli-k3/training-ahli-k3-pemadam-kebakaran/pemadam-kebakaran-kelas-c/?$ /pelatihan/damkar-kelas-c/ [R=301,L]
+  RewriteRule ^ahli-k3/training-ahli-k3-pesawat-angkat-angkut/?$ /pelatihan/operator-alat-berat/ [R=301,L]
+  RewriteRule ^ahli-k3/training-ahli-k3-pesawat-uap-dan-bejana-tekan/?$ /pelatihan/pesawat-uap-bejana-tekan/ [R=301,L]
+  RewriteRule ^basic-h2s-training-course-9014-opito-approved/?$ /pelatihan/training-basic-h2s-opito/ [R=301,L]
+  RewriteRule ^berita-training/?$ /jadwal/ [R=301,L]
+  RewriteRule ^bnsp/?$ /pelatihan/ [R=301,L]
+  RewriteRule ^bnsp/ahli-muda-k3-umum-bnsp/?$ /pelatihan/ahli-k3/ [R=301,L]
+  RewriteRule ^bnsp/k3-migas-bnsp-jakarta/?$ /pelatihan/k3-migas-pertambangan/ [R=301,L]
+  RewriteRule ^bnsp/okupasi-nasional-penjamah-makanan-food-handler/?$ /pelatihan/ [R=301,L]
+  RewriteRule ^bnsp/operator-pengambilan-contoh-air/?$ /pelatihan/lingkungan-energi/ [R=301,L]
+  RewriteRule ^bnsp/pelatihan-dan-sertifikasi-auditor-energi/?$ /pelatihan/lingkungan-energi/ [R=301,L]
+  RewriteRule ^bnsp/pelatihan-dan-sertifikasi-manajer-energi/?$ /pelatihan/lingkungan-energi/ [R=301,L]
+  RewriteRule ^bnsp/pelatihan-investigasi-insiden-sertifikasi-bnsp/?$ /pelatihan/training-incident-investigation/ [R=301,L]
+  RewriteRule ^bnsp/pelatihan-lingkungan-sertifikasi-kompetensi-bnsp-pppa-pppu-popal-poipu-limbah-b3-amdal/?$ /pelatihan/lingkungan-energi/ [R=301,L]
+  RewriteRule ^bnsp/pemantauan-dan-analisis-pengelolaan-limbah-b3/?$ /pelatihan/lingkungan-energi/ [R=301,L]
+  RewriteRule ^bnsp/pemantauan-dan-analisis-pengolahan-sampah-limbah-padat-non-b3/?$ /pelatihan/lingkungan-energi/ [R=301,L]
+  RewriteRule ^contact-3/?$ /kontak/ [R=301,L]
+  RewriteRule ^higiene-industri/?$ /pelatihan/higiene-industri/ [R=301,L]
+  RewriteRule ^home/?$ / [R=301,L]
+  RewriteRule ^hubungi-kami/?$ /kontak/ [R=301,L]
+  RewriteRule ^in-house-training/?$ /layanan/ [R=301,L]
+  RewriteRule ^inhouse-first-aid-p3k-awareness/?$ /pelatihan/p3k-kesehatan/ [R=301,L]
+  RewriteRule ^jadwal/([^/]+)/pemadam-kebakaran-kelas-a/([^/]+)/?$ /jadwal/$1/damkar-kelas-a/$2/ [R=301,L]
+  RewriteRule ^jadwal/([^/]+)/pemadam-kebakaran-kelas-b/([^/]+)/?$ /jadwal/$1/damkar-kelas-b/$2/ [R=301,L]
+  RewriteRule ^jadwal/([^/]+)/pemadam-kebakaran-kelas-c/([^/]+)/?$ /jadwal/$1/damkar-kelas-c/$2/ [R=301,L]
+  RewriteRule ^jasa-pendampingan-sertifikasi-sistem-manajemen-mutu-berdasarkan-iso-90012015/?$ /layanan/ [R=301,L]
+  RewriteRule ^jasa-pendampingan-sertifikasi-smk3-perusahaan/?$ /layanan/ [R=301,L]
+  RewriteRule ^jasa-pengurusan-slf-sertifikat-laik-fungsi/?$ /layanan/ [R=301,L]
+  RewriteRule ^juru-las-welder/?$ /pelatihan/juru-las-welder/ [R=301,L]
+  RewriteRule ^juru-las-welder/juru-las-gtaw/?$ /pelatihan/juru-las-welder/ [R=301,L]
+  RewriteRule ^juru-las-welder/juru-las-smaw/?$ /pelatihan/juru-las-welder/ [R=301,L]
+  RewriteRule ^k3-konstruksi-bnsp/?$ /pelatihan/k3-konstruksi/ [R=301,L]
+  RewriteRule ^k3-migas-bnsp/?$ /pelatihan/k3-migas-pertambangan/ [R=301,L]
+  RewriteRule ^k3-migas/?$ /pelatihan/k3-migas-pertambangan/ [R=301,L]
+  RewriteRule ^k3-umum-bnsp/?$ /pelatihan/ahli-k3/ [R=301,L]
+  RewriteRule ^operator-k3/?$ /pelatihan/ [R=301,L]
+  RewriteRule ^operator-k3/operator-boiler/?$ /pelatihan/pesawat-uap-bejana-tekan/ [R=301,L]
+  RewriteRule ^operator-k3/operator-crane/?$ /pelatihan/operator-crane/ [R=301,L]
+  RewriteRule ^operator-k3/operator-dan-teknisi-lift/?$ /pelatihan/operator-alat-berat/ [R=301,L]
+  RewriteRule ^operator-k3/operator-forklift/?$ /pelatihan/operator-forklift/ [R=301,L]
+  RewriteRule ^operator-k3/operator-genset/?$ /pelatihan/operator-genset/ [R=301,L]
+  RewriteRule ^operator-k3/operator-gondola-2/?$ /pelatihan/operator-gondola/ [R=301,L]
+  RewriteRule ^operator-k3/operator-gondola/?$ /pelatihan/operator-gondola/ [R=301,L]
+  RewriteRule ^operator-k3/pelatihan-operator-boiler-tingkat-1/?$ /pelatihan/operator-boiler-tingkat-1/ [R=301,L]
+  RewriteRule ^operator-k3/pelatihan-operator-boiler-tingkat-2/?$ /pelatihan/operator-boiler-tingkat-2/ [R=301,L]
+  RewriteRule ^operator-k3/pelatihan-p3k/?$ /pelatihan/petugas-p3k/ [R=301,L]
+  RewriteRule ^operator-k3/pelatihan-petugas-k3-kimia/?$ /pelatihan/k3-kimia-risiko-proses/ [R=301,L]
+  RewriteRule ^operator-k3/pelatihan-rigger-juru-ikat/?$ /pelatihan/training-rigger-kemnaker/ [R=301,L]
+  RewriteRule ^operator-k3/pelatihan-sertifikasi-k3-deteksi-gas/?$ /pelatihan/k3-kimia-risiko-proses/ [R=301,L]
+  RewriteRule ^operator-k3/teknisi-k3-listrik/?$ /pelatihan/teknisi-k3-listrik/ [R=301,L]
+  RewriteRule ^operator-k3/teknisi-k3-perancah/?$ /pelatihan/teknisi-k3-perancah/ [R=301,L]
+  RewriteRule ^operator-pemula/?$ /pelatihan/operator-alat-berat/ [R=301,L]
+  RewriteRule ^operator-pemula/pelatihan-operator-forklift-bisa-untuk-pemula/?$ /pelatihan/operator-forklift/ [R=301,L]
+  RewriteRule ^operator-wheel-loader/?$ /pelatihan/operator-alat-berat/ [R=301,L]
+  RewriteRule ^operator/?$ /pelatihan/ [R=301,L]
+  RewriteRule ^pelatihan-awareness/?$ /pelatihan/ [R=301,L]
+  RewriteRule ^pelatihan-awareness/energi/?$ /pelatihan/lingkungan-energi/ [R=301,L]
+  RewriteRule ^pelatihan-awareness/training-awareness-emergency-response-plan/?$ /pelatihan/training-awareness-emergency-response-plan/ [R=301,L]
+  RewriteRule ^pelatihan-k3-operator-mesin-produksi-perkakas-kelas-2/?$ /pelatihan/pesawat-uap-bejana-tekan/ [R=301,L]
+  RewriteRule ^pelatihan-operator-mesin-produksi-perkakas-kelas-1/?$ /pelatihan/pesawat-uap-bejana-tekan/ [R=301,L]
+  RewriteRule ^pelatihan-tenaga-kerja-pada-ketinggian-tingkat-2/?$ /pelatihan/training-tkpk-2/ [R=301,L]
+  RewriteRule ^pelatihan/pemadam-kebakaran-kelas-a/?$ /pelatihan/damkar-kelas-a/ [R=301,L]
+  RewriteRule ^pelatihan/pemadam-kebakaran-kelas-b/?$ /pelatihan/damkar-kelas-b/ [R=301,L]
+  RewriteRule ^pelatihan/pemadam-kebakaran-kelas-c/?$ /pelatihan/damkar-kelas-c/ [R=301,L]
+  RewriteRule ^pelatihan/welder-rigging/?$ /pelatihan/juru-las-welder/ [R=301,L]
+  RewriteRule ^pelatihank3/?$ /pelatihan/ [R=301,L]
+  RewriteRule ^pendaftaran/?$ /jadwal/ [R=301,L]
+  RewriteRule ^perpanjang-lisensi-k3/?$ /layanan/perpanjang-lisensi-k3/ [R=301,L]
+  RewriteRule ^perpanjang-sio-forklift/?$ /layanan/perpanjang-sio-forklift/ [R=301,L]
+  RewriteRule ^petugas-penyelamat-ruang-terbatas-confined-space/?$ /pelatihan/ruang-terbatas/ [R=301,L]
+  RewriteRule ^petugas-teknisi/?$ /pelatihan/ [R=301,L]
+  RewriteRule ^petugas/?$ /pelatihan/ [R=301,L]
+  RewriteRule ^riksa-uji/?$ /layanan/ [R=301,L]
+  RewriteRule ^safety-bekerja-di-ketinggian/?$ /pelatihan/bekerja-pada-ketinggian/ [R=301,L]
+  RewriteRule ^safety-bekerja-di-ketinggian/bekerja-pada-ketinggian-tat/?$ /pelatihan/bekerja-pada-ketinggian/ [R=301,L]
+  RewriteRule ^safety-general/?$ /pelatihan/ [R=301,L]
+  RewriteRule ^safety-general/incident-investigation/?$ /pelatihan/training-incident-investigation/ [R=301,L]
+  RewriteRule ^safety-general/training-emergency-response-plan/?$ /pelatihan/training-emergency-response-plan/ [R=301,L]
+  RewriteRule ^safety-kebakaran/?$ /pelatihan/kebakaran-emergency/ [R=301,L]
+  RewriteRule ^safety-kebakaran/damkar-kelas-d/?$ /pelatihan/damkar-kelas-d/ [R=301,L]
+  RewriteRule ^safety-kebakaran/pemadam-kebakaran-kelas-a/?$ /pelatihan/damkar-kelas-a/ [R=301,L]
+  RewriteRule ^safety-kebakaran/training-paket-pemadam-kebakaran-kelas-d-b-a/?$ /pelatihan/kebakaran-emergency/ [R=301,L]
+  RewriteRule ^safety-kesehatan-2/?$ /pelatihan/p3k-kesehatan/ [R=301,L]
+  RewriteRule ^safety-kesehatan-2/pelatihan-medical-check-up-and-fit-to-work/?$ /pelatihan/higiene-industri/ [R=301,L]
+  RewriteRule ^safety-kesehatan-2/training-hiperkes/?$ /pelatihan/higiene-industri/ [R=301,L]
+  RewriteRule ^safety-offshore/?$ /pelatihan/k3-migas-pertambangan/ [R=301,L]
+  RewriteRule ^safety-offshore/bosiet-huet-basic-sea-survival/?$ /pelatihan/training-bosiet-huet-basic-sea-survival/ [R=301,L]
+  RewriteRule ^safety-offshore/bosiet-opito/?$ /pelatihan/training-bosiet-opito/ [R=301,L]
+  RewriteRule ^safety-offshore/pelatihan-penanganan-h2s/?$ /pelatihan/training-penanganan-h2s/ [R=301,L]
+  RewriteRule ^safety-offshore/rigger-offshore/?$ /pelatihan/training-rigger-offshore/ [R=301,L]
+  RewriteRule ^safety-pertambangan/?$ /pelatihan/k3-migas-pertambangan/ [R=301,L]
+  RewriteRule ^safety-pertambangan/pembekalan-pengawas-operasional-pertama-pop-pertambangan/?$ /pelatihan/training-pop-pertambangan/ [R=301,L]
+  RewriteRule ^sertifikasi-kemenaker-ri/?$ /pelatihan/ [R=301,L]
+  RewriteRule ^sertifikasi-kemenaker-ri/teknisi-k3-ruang-terbatas/?$ /pelatihan/training-k3-bahaya-confined-space/ [R=301,L]
+  RewriteRule ^services/?$ /layanan/ [R=301,L]
+  RewriteRule ^sistem-manajemen-keselamatan-dan-kesehatan-kerja-k3/?$ /pelatihan/ [R=301,L]
+  RewriteRule ^smk3/?$ /pelatihan/ [R=301,L]
+  RewriteRule ^supervisi-perancah/?$ /pelatihan/k3-konstruksi/ [R=301,L]
+  RewriteRule ^teknisi/?$ /pelatihan/ [R=301,L]
+  RewriteRule ^training-ahli-higiene-industri-madya-hima-sertifikasi-bnsp/?$ /pelatihan/higiene-industri/ [R=301,L]
+  RewriteRule ^training-ahli-higiene-industri-muda-himu-sertifikasi-bnsp/?$ /pelatihan/higiene-industri/ [R=301,L]
+  RewriteRule ^training-ahli-higiene-industri-utama-hiu-sertifikasi-bnsp/?$ /pelatihan/higiene-industri/ [R=301,L]
+  RewriteRule ^training-ahli-k3-madya-konstruksi-sertifikasi-bnsp/?$ /pelatihan/k3-konstruksi/ [R=301,L]
+  RewriteRule ^training-ahli-k3-muda-konstruksi-sertifikasi-bnsp/?$ /pelatihan/k3-konstruksi/ [R=301,L]
+  RewriteRule ^training-ahli-k3-umum-madya-bersertifikasi-bnsp/?$ /pelatihan/ahli-k3/ [R=301,L]
+  RewriteRule ^training-ahli-k3-umum-muda-bersertifikasi-bnsp/?$ /pelatihan/ahli-k3/ [R=301,L]
+  RewriteRule ^training-ahli-k3-umum-utama-bersertifikasi-bnsp/?$ /pelatihan/ahli-k3/ [R=301,L]
+  RewriteRule ^training-ahli-k3-utama-konstruksi-sertifikasi-bnsp/?$ /pelatihan/k3-konstruksi/ [R=301,L]
+  RewriteRule ^training-ak3-muda-sertifikasi-bnsp/?$ /pelatihan/ahli-k3/ [R=301,L]
+  RewriteRule ^training-auditor-smk3-bersertifikasi-bnsp/?$ /pelatihan/training-auditor-smk3-bnsp/ [R=301,L]
+  RewriteRule ^training-auditor-smk3/?$ /pelatihan/training-auditor-smk3-kemnaker/ [R=301,L]
+  RewriteRule ^training-dasar-dasar-k3-bersertifikasi-bnsp/?$ /pelatihan/ahli-k3/ [R=301,L]
+  RewriteRule ^training-fireman-1-2-dan-fire-officer-sertifikasi-bnsp/?$ /pelatihan/kebakaran-emergency/ [R=301,L]
+  RewriteRule ^training-hazops-bersertifikasi-bnsp/?$ /pelatihan/k3-kimia-risiko-proses/ [R=301,L]
+  RewriteRule ^training-k3-bahaya-confined-space/?$ /pelatihan/training-k3-bahaya-confined-space/ [R=301,L]
+  RewriteRule ^training-k3-investigasi-kecelakaan-kerja-bersertifikasi-bnsp/?$ /pelatihan/training-incident-investigation/ [R=301,L]
+  RewriteRule ^training-k3-listrik/?$ /pelatihan/k3-listrik/ [R=301,L]
+  RewriteRule ^training-k3-manajemen-alat-pelindung-diri/?$ /pelatihan/training-k3-manajemen-apd/ [R=301,L]
+  RewriteRule ^training-operator-gas-tester-bersertifikasi-bnsp/?$ /pelatihan/k3-kimia-risiko-proses/ [R=301,L]
+  RewriteRule ^training-operator-k3-migas-bersertifikasi-bnsp/?$ /pelatihan/k3-migas-pertambangan/ [R=301,L]
+  RewriteRule ^training-pengawas-k3-migas-bersertifikasi-bnsp/?$ /pelatihan/k3-migas-pertambangan/ [R=301,L]
+  RewriteRule ^training-petugas-penanganan-bahaya-gas-h2s-sertifikasi-bnsp/?$ /pelatihan/training-penanganan-h2s/ [R=301,L]
+  RewriteRule ^training-teknisi-k3-bidang-bejana-tekanan-tangki-timbun/?$ /pelatihan/pesawat-uap-bejana-tekan/ [R=301,L]
+  RewriteRule ^training-teknisi-k3-bidang-pesawat-angkat-dan-angkut/?$ /pelatihan/operator-alat-berat/ [R=301,L]
+  RewriteRule ^training-teknisi-k3-bidang-pesawat-tenaga-produksi/?$ /pelatihan/pesawat-uap-bejana-tekan/ [R=301,L]
+  # END LEGACY REDIRECTS
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
-
-  # ---- 301 URL lama (legacy) ke halaman baru -------------------------
-  # Belum ada mapping REDIRECT yang diaudit/disetujui.
-  # Isi aturan path redirect di sini hanya setelah target baru diverifikasi.
-
-  # ---- Satu alamat kanonis: https tanpa www ---------------------------
-  # Hanya untuk domain produksi (pusattrainingk3.com).
-  # Domain lain (mis. *.lan/staging) tetap di host-nya sendiri.
-  RewriteCond %{HTTP_HOST} ^(www\.)?pusattrainingk3\.com$ [NC]
-  RewriteCond %{HTTPS} off
-  RewriteCond %{HTTP:X-Forwarded-Proto} !https
-  RewriteRule ^ https://pusattrainingk3.com%{REQUEST_URI} [L,R=301]
-  RewriteCond %{HTTP_HOST} ^www\.pusattrainingk3\.com$ [NC]
-  RewriteRule ^ https://pusattrainingk3.com%{REQUEST_URI} [L,R=301]
-
-  # /index.html -> / (hindari konten ganda)
-  RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
-  RewriteRule ^ /%1 [L,R=301]
-</IfModule>
-
-<IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript application/json application/xml application/manifest+json image/svg+xml
-</IfModule>
-
-<IfModule mod_expires.c>
-  ExpiresActive On
-  ExpiresDefault "access plus 1 week"
-  ExpiresByType text/html "access plus 0 seconds"
-  ExpiresByType application/json "access plus 0 seconds"
-  ExpiresByType application/xml "access plus 1 hour"
-  ExpiresByType text/xml "access plus 1 hour"
-  ExpiresByType text/plain "access plus 1 minute"
-  ExpiresByType text/css "access plus 1 year"
-  ExpiresByType application/javascript "access plus 1 year"
-  ExpiresByType application/manifest+json "access plus 1 year"
-  ExpiresByType font/woff2 "access plus 1 year"
-  ExpiresByType image/webp "access plus 1 year"
-  ExpiresByType image/png "access plus 1 year"
-  ExpiresByType image/jpeg "access plus 1 year"
-</IfModule>
-
-<IfModule mod_headers.c>
-  Header always set X-Content-Type-Options "nosniff"
-  Header always set X-Frame-Options "SAMEORIGIN"
-  Header always set Referrer-Policy "strict-origin-when-cross-origin"
-  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
-  <FilesMatch "\.(html|json)$">
-    Header set Cache-Control "no-cache"
-  </FilesMatch>
-  <FilesMatch "\.woff2$">
-    Header set Access-Control-Allow-Origin "*"
-  </FilesMatch>
+  RewriteBase /
 </IfModule>

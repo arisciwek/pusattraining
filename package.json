@@ -8,8 +8,11 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "check": "astro sync && tsc --noEmit",
+    "check": "astro sync && tsc --noEmit && npm run redirects:check",
     "build": "npm run check && astro build",
+    "redirects:generate": "node scripts/generate-htaccess-redirects.mjs --write",
+    "redirects:check": "node scripts/generate-htaccess-redirects.mjs --check",
+    "test:redirects": "node --test scripts/generate-htaccess-redirects.test.mjs",
     "preview": "astro preview",
     "schedules:discover": "node scripts/discover-schedules.mjs",
     "test:schedules:discover": "node --test scripts/discover-schedules.test.mjs",
@@ -35,5 +38,9 @@
     "astro": "7.4.0",
     "tailwindcss": "4.3.3",
     "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "@types/culori": "^4.0.1",
+    "culori": "^4.0.2"
   }
 }

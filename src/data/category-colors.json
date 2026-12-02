@@ -1,0 +1,227 @@
+[
+  {
+    "categoryId": 2001,
+    "slug": "kategori-2001",
+    "lightnessOffset": 0,
+    "slots": {
+      "bg": "#385db8",
+      "textOnBg": "#f5f8ff",
+      "bgSoft": "#e7efff",
+      "textOnSoft": "#01074b",
+      "border": "#4d6291",
+      "borderStrong": "#153182",
+      "icon": "#385db8",
+      "focusRing": "#284cac"
+    }
+  },
+  {
+    "categoryId": 2002,
+    "slug": "kategori-2002",
+    "lightnessOffset": 0,
+    "slots": {
+      "bg": "#9d4600",
+      "textOnBg": "#fff6f2",
+      "bgSoft": "#ffeadf",
+      "textOnSoft": "#280d00",
+      "border": "#885539",
+      "borderStrong": "#602800",
+      "icon": "#9d4600",
+      "focusRing": "#883c00"
+    }
+  },
+  {
+    "categoryId": 2003,
+    "slug": "kategori-2003",
+    "lightnessOffset": 0,
+    "slots": {
+      "bg": "#006a9f",
+      "textOnBg": "#f3faff",
+      "bgSoft": "#e0f1ff",
+      "textOnSoft": "#001829",
+      "border": "#35698d",
+      "borderStrong": "#003f61",
+      "icon": "#006a9f",
+      "focusRing": "#005b89"
+    }
+  },
+  {
+    "categoryId": 2004,
+    "slug": "kategori-2004",
+    "lightnessOffset": 0,
+    "slots": {
+      "bg": "#a83634",
+      "textOnBg": "#fff6f5",
+      "bgSoft": "#ffe9e6",
+      "textOnSoft": "#320003",
+      "border": "#8b504c",
+      "borderStrong": "#72020e",
+      "icon": "#a83634",
+      "focusRing": "#9b1e22"
+    }
+  },
+  {
+    "categoryId": 2005,
+    "slug": "kategori-2005",
+    "lightnessOffset": 0,
+    "slots": {
+      "bg": "#80449f",
+      "textOnBg": "#fcf6ff",
+      "bgSoft": "#f6e9fd",
+      "textOnSoft": "#250035",
+      "border": "#735584",
+      "borderStrong": "#531a6d",
+      "icon": "#80449f",
+      "focusRing": "#733193"
+    }
+  },
+  {
+    "categoryId": 2006,
+    "slug": "kategori-2006",
+    "lightnessOffset": 0,
+    "slots": {
+      "bg": "#875800",
+      "textOnBg": "#fff7ee",
+      "bgSoft": "#fbecd9",
+      "textOnSoft": "#211200",
+      "border": "#7f5c2b",
+      "borderStrong": "#523300",
+      "icon": "#875800",
+      "focusRing": "#754b00"
+    }
+  },
+  {
+    "categoryId": 2007,
+    "slug": "kategori-2007",
+    "lightnessOffset": 0,
+    "slots": {
+      "bg": "#007559",
+      "textOnBg": "#ecfdf6",
+      "bgSoft": "#dcf5eb",
+      "textOnSoft": "#001c13",
+      "border": "#2b725b",
+      "borderStrong": "#004634",
+      "icon": "#007559",
+      "focusRing": "#00654d"
+    }
+  },
+  {
+    "categoryId": 2008,
+    "slug": "kategori-2008",
+    "lightnessOffset": 0,
+    "slots": {
+      "bg": "#746300",
+      "textOnBg": "#fcf9ea",
+      "bgSoft": "#f4efd9",
+      "textOnSoft": "#1b1600",
+      "border": "#706328",
+      "borderStrong": "#453a00",
+      "icon": "#746300",
+      "focusRing": "#645500"
+    }
+  },
+  {
+    "categoryId": 2009,
+    "slug": "kategori-2009",
+    "lightnessOffset": 0,
+    "slots": {
+      "bg": "#634fb2",
+      "textOnBg": "#f8f7ff",
+      "bgSoft": "#edecff",
+      "textOnSoft": "#190045",
+      "border": "#625b8e",
+      "borderStrong": "#3c257d",
+      "icon": "#634fb2",
+      "focusRing": "#563ea6"
+    }
+  },
+  {
+    "categoryId": 2010,
+    "slug": "kategori-2010",
+    "lightnessOffset": 0,
+    "slots": {
+      "bg": "#107823",
+      "textOnBg": "#f1fcf0",
+      "bgSoft": "#e3f4e2",
+      "textOnSoft": "#001d03",
+      "border": "#456f46",
+      "borderStrong": "#00480e",
+      "icon": "#107823",
+      "focusRing": "#006818"
+    }
+  },
+  {
+    "categoryId": 2011,
+    "slug": "kategori-2011",
+    "lightnessOffset": 0,
+    "slots": {
+      "bg": "#5a6d00",
+      "textOnBg": "#f6fbec",
+      "bgSoft": "#ebf2dc",
+      "textOnSoft": "#131900",
+      "border": "#5c6a34",
+      "borderStrong": "#344100",
+      "icon": "#5a6d00",
+      "focusRing": "#4d5e00"
+    }
+  },
+  {
+    "categoryId": 2012,
+    "slug": "kategori-2012",
+    "lightnessOffset": 0,
+    "slots": {
+      "bg": "#a3345e",
+      "textOnBg": "#fff6f8",
+      "bgSoft": "#ffe8ed",
+      "textOnSoft": "#300014",
+      "border": "#894f60",
+      "borderStrong": "#6e0236",
+      "icon": "#a3345e",
+      "focusRing": "#961d50"
+    }
+  },
+  {
+    "categoryId": 2013,
+    "slug": "kategori-2013",
+    "lightnessOffset": 0,
+    "slots": {
+      "bg": "#963a82",
+      "textOnBg": "#fff5fc",
+      "bgSoft": "#fde7f6",
+      "textOnSoft": "#2c0024",
+      "border": "#805174",
+      "borderStrong": "#640e54",
+      "icon": "#963a82",
+      "focusRing": "#882575"
+    }
+  },
+  {
+    "categoryId": 2014,
+    "slug": "kategori-2014",
+    "lightnessOffset": 0,
+    "slots": {
+      "bg": "#007271",
+      "textOnBg": "#eafdfc",
+      "bgSoft": "#d9f5f4",
+      "textOnSoft": "#001b1a",
+      "border": "#157170",
+      "borderStrong": "#004443",
+      "icon": "#007271",
+      "focusRing": "#006261"
+    }
+  },
+  {
+    "categoryId": 2015,
+    "slug": "kategori-2015",
+    "lightnessOffset": 0,
+    "slots": {
+      "bg": "#006f84",
+      "textOnBg": "#eefbff",
+      "bgSoft": "#d9f4fc",
+      "textOnSoft": "#001a21",
+      "border": "#1d6e81",
+      "borderStrong": "#004250",
+      "icon": "#006f84",
+      "focusRing": "#006072"
+    }
+  }
+]
