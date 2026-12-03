@@ -117,17 +117,23 @@ npm run build
 
 Skrip default **dry-run**. Perubahan ke produksi hanya terjadi dengan `--apply`.
 
-Catatan: skrip operasional (`deploy-rsync.sh`, `deploy-rollback.sh`,
-`backup-production.sh`) bersifat lokal dan **tidak dilacak Git** (lihat
-`.gitignore`). Dokumen ini adalah rujukan perilakunya; bila skrip hilang,
-alur di atas dan bagian risiko adalah spesifikasinya.
+Catatan: skrip operasional (`deploy-rsync.sh`, `backup-production.sh`)
+bersifat lokal dan **tidak dilacak Git** (lihat `.gitignore`). Dokumen ini
+adalah rujukan perilakunya; bila skrip hilang, alur di atas dan bagian risiko
+adalah spesifikasinya.
 
-## Rollback
+## Pemulihan manual
 
-| Skenario | Tindakan | Waktu |
-|---|---|---|
-| Astro salah rilis | deploy ulang `dist/` dari commit sebelumnya | ~10 detik |
-| Harus kembali ke WordPress | rename `public_html` → `public_html-astro-<stamp>`, rename `public_html-wp-<stamp>` → `public_html` | ~1 detik |
+Deploy **tidak** melakukan rollback otomatis. Jika health check gagal, deploy
+dibiarkan live dan skrip berhenti dengan pesan error; docroot sebelumnya tetap
+tersimpan di `public_html-wp-<stamp>` untuk pemeriksaan manual.
+
+Untuk kembali ke versi sebelumnya, tukar direktori docroot secara manual:
+
+```bash
+mv public_html public_html-astro-<stamp>
+mv public_html-wp-<stamp> public_html
+```
 | Data hilang/rusak | restore `db-*.sql.gz` + `docroot-*.tar.gz` dari backup | menit |
 
 ## Non-goals

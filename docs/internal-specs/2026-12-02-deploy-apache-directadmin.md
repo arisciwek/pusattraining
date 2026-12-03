@@ -6,5 +6,5 @@
 3. Tukar direktori docroot (rename `public_html`).
 4. Jalankan health check.
 
-## Rollback
-Gunakan `scripts/deploy-rollback.sh <STAMP> --apply` untuk mengembalikan ke versi sebelumnya.
+## Pemulihan Manual
+Deploy tidak melakukan rollback otomatis. Jika health check gagal, deploy dibiarkan live dan docroot sebelumnya tetap tersimpan di `public_html-wp-<stamp>`. Untuk kembali ke versi sebelumnya, tukar direktori docroot secara manual.
