@@ -1,3 +1,12 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Canonical URL: force HTTPS and WWW
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} !^www\.pusattrainingk3\.com$ [NC]
+  RewriteRule ^ https://www.pusattrainingk3.com%{REQUEST_URI} [R=301,L]
+
   # BEGIN LEGACY REDIRECTS
   # Dihasilkan oleh scripts/generate-htaccess-redirects.mjs dari
   # docs/LEGACY-REDIRECT-MAP.csv. JANGAN diedit manual.
@@ -142,12 +151,4 @@
   RewriteRule ^training-teknisi-k3-bidang-pesawat-angkat-dan-angkut/?$ /pelatihan/operator-alat-berat/ [R=301,L]
   RewriteRule ^training-teknisi-k3-bidang-pesawat-tenaga-produksi/?$ /pelatihan/pesawat-uap-bejana-tekan/ [R=301,L]
   # END LEGACY REDIRECTS
-
-RewriteEngine On
-RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
-RewriteRule ^(.*)$ http://%1/$1 [R=301,L]
-
-<IfModule mod_rewrite.c>
-  RewriteEngine On
-  RewriteBase /
 </IfModule>
