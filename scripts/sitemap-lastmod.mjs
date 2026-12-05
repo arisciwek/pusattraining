@@ -99,6 +99,18 @@ function setMax(map, key, date) {
   if (!previous || date > previous) map.set(key, date);
 }
 
+function maxDate(dates) {
+  let result;
+  for (const date of dates) {
+    if (date && (!result || date > result)) result = date;
+  }
+  return result;
+}
+
+function editorialLastmod(frontmatter) {
+  return validDate(scalar(frontmatter, 'updatedDate')) || validDate(scalar(frontmatter, 'pubDate'));
+}
+
 /**
  * Build sitemap lastmod values from the same frontmatter records that produce
  * the schedule routes. The content root can be a filesystem path or file URL.
@@ -156,6 +168,106 @@ export async function buildScheduleLastmodMap(contentRoot) {
 
   for (const [path, date] of monthLastmod) lastmodByPath.set(path, date);
   if (indexLastmod) lastmodByPath.set('/jadwal/', indexLastmod);
+
+  return lastmodByPath;
+}
+
+const ARTICLE_PAGE_SIZE = 9;
+
+/**
+ * Build sitemap lastmod values for editorial content and listing routes from
+ * the same frontmatter records that produce those pages.
+ *
+ * Detail routes use `updatedDate`, falling back to `pubDate`. Archive pages
+ * (article pagination, service index) use the newest date among the entries
+ * they render. Draft entries are excluded, matching getCollection filters.
+ */
+export async function buildContentLastmodMap(contentRoot) {
+  const root = contentRoot instanceof URL ? fileURLToPath(contentRoot) : contentRoot;
+  const lastmodByPath = new Map();
+
+  const articles = [];
+  for (const file of await markdownFiles(join(root, 'articles'))) {
+    const frontmatter = frontmatterOf(await readFile(file, 'utf8'));
+    if (scalar(frontmatter, 'draft') === 'true') continue;
+
+    const slug = scalar(frontmatter, 'slug');
+    const date = editorialLastmod(frontmatter);
+    if (!slug || !date) continue;
+
+    lastmodByPath.set(`/artikel/${slug}/`, date);
+    articles.push({ slug, pubDate: validDate(scalar(frontmatter, 'pubDate')), date });
+  }
+
+  // Article archive pages follow the same ordering as src/pages/artikel/[slug].astro.
+  articles.sort((a, b) => (b.pubDate?.getTime() ?? 0) - (a.pubDate?.getTime() ?? 0)
+    || b.slug.localeCompare(a.slug));
+  const articlePageCount = Math.max(1, Math.ceil(articles.length / ARTICLE_PAGE_SIZE));
+  for (let page = 1; page <= articlePageCount; page += 1) {
+    const pageArticles = articles.slice((page - 1) * ARTICLE_PAGE_SIZE, page * ARTICLE_PAGE_SIZE);
+    const pageLastmod = maxDate(pageArticles.map((article) => article.date));
+    if (pageLastmod) {
+      setMax(lastmodByPath, page === 1 ? '/artikel/' : `/artikel/${page}/`, pageLastmod);
+    }
+  }
+
+  // Trainings and category pages share the /pelatihan/<slug>/ route.
+  for (const file of await markdownFiles(join(root, 'trainings'))) {
+    const frontmatter = frontmatterOf(await readFile(file, 'utf8'));
+    if (scalar(frontmatter, 'draft') === 'true') continue;
+
+    const slug = scalar(frontmatter, 'slug');
+    const date = editorialLastmod(frontmatter);
+    if (slug && date) setMax(lastmodByPath, `/pelatihan/${slug}/`, date);
+  }
+
+  // Services plus the /layanan/ index.
+  for (const file of await markdownFiles(join(root, 'services'))) {
+    const frontmatter = frontmatterOf(await readFile(file, 'utf8'));
+    if (scalar(frontmatter, 'draft') === 'true') continue;
+
+    const slug = scalar(frontmatter, 'slug');
+    const date = editorialLastmod(frontmatter);
+    if (!slug || !date) continue;
+
+    setMax(lastmodByPath, `/layanan/${slug}/`, date);
+    setMax(lastmodByPath, '/layanan/', date);
+  }
+
+  // Standard pages, including the home page and the page-backed /pelatihan/ index.
+  for (const file of await markdownFiles(join(root, 'pages'))) {
+    const frontmatter = frontmatterOf(await readFile(file, 'utf8'));
+    if (scalar(frontmatter, 'draft') === 'true') continue;
+
+    const slug = scalar(frontmatter, 'slug');
+    const date = editorialLastmod(frontmatter);
+    if (!slug || !date) continue;
+
+    const path = scalar(frontmatter, 'pageType') === 'category'
+      ? `/pelatihan/${slug}/`
+      : slug === 'home' ? '/' : `/${slug}/`;
+    setMax(lastmodByPath, path, date);
+  }
+
+  return lastmodByPath;
+}
+
+/**
+ * Combined lastmod map for the sitemap. Overlapping routes (e.g. /jadwal/)
+ * keep the newest date from either source.
+ */
+export async function buildSitemapLastmodMap(contentRoot) {
+  const [contentLastmod, scheduleLastmod] = await Promise.all([
+    buildContentLastmodMap(contentRoot),
+    buildScheduleLastmodMap(contentRoot),
+  ]);
+  const lastmodByPath = new Map(contentLastmod);
+  for (const [path, date] of scheduleLastmod) setMax(lastmodByPath, path, date);
+
+  // /training/ renders the same category catalog as /pelatihan/ and is
+  // canonicalized there, so it inherits the catalog's lastmod.
+  const catalogLastmod = lastmodByPath.get('/pelatihan/');
+  if (catalogLastmod) setMax(lastmodByPath, '/training/', catalogLastmod);
 
   return lastmodByPath;
 }

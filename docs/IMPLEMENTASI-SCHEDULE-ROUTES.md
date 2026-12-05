@@ -65,7 +65,7 @@ Halaman detail menghasilkan JSON-LD `Event` dengan `@id` berupa canonical detail
 - `SiteLayout` menghasilkan title, description, canonical, Open Graph, dan Twitter Card. Canonical menggunakan path halaman saat ini pada `Astro.site`.
 - Komponen `Breadcrumb` merender navigasi HTML dan JSON-LD `BreadcrumbList`.
 - `@astrojs/sitemap` menerima static routes hasil build dan mengecualikan halaman 404.
-- Resolver `scripts/sitemap-lastmod.mjs` memetakan `updatedDate` schedule (fallback `pubDate`) ke detail, arsip bulanan, dan indeks jadwal. Arsip memakai tanggal pembaruan schedule terbaru pada bulan tersebut; indeks memakai maksimum tanggal pembaruan schedule publik dan halaman jadwal.
+- Resolver `scripts/sitemap-lastmod.mjs` memetakan `updatedDate` schedule (fallback `pubDate`) ke detail, arsip bulanan, dan indeks jadwal. Arsip memakai tanggal pembaruan schedule terbaru pada bulan tersebut; indeks memakai maksimum tanggal pembaruan schedule publik dan halaman jadwal. Resolver yang sama juga mengisi `lastmod` untuk artikel/brosur, training, halaman kategori, layanan, halaman standar, serta halaman arsip (`/artikel/` dan paginasi, `/layanan/`, `/pelatihan/`, `/training/`).
 - Internal links pada ScheduleCard dan halaman training memakai helper URL yang sama.
 
 ## 6. Inventaris dan validasi
