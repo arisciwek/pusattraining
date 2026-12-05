@@ -7,8 +7,8 @@ slug: manajer-pengumpulan-limbah-b3
 title: "Pelatihan Manajer Pengumpulan Limbah B3 Jenjang Kualifikasi 6"
 description: "Pelatihan Manajer Pengumpulan Limbah B3 Jenjang Kualifikasi 6 membekali penanggung jawab dan pengawas dengan kompetensi pengawasan penerimaan, verifikasi, pemilahan, penyimpanan, pencatatan, dan penyerahan Limbah B3."
 categoryIds: [2011]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:43:53+00:00'
+updatedDate: '2026-11-19T00:13:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Manajer Pengumpulan Limbah B3 Jenjang Kualifikasi 6"

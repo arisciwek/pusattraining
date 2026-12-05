@@ -7,8 +7,8 @@ slug: operator-pemanfaatan-limbah-b3-substitusi-bahan-bakar
 title: "Pelatihan Operator Pemanfaatan Limbah B3 sebagai Substitusi Bahan Bakar Jenjang Kualifikasi 3"
 description: "Pelatihan Operator Pemanfaatan Limbah B3 sebagai Substitusi Bahan Bakar Jenjang Kualifikasi 3 membekali operator dan pelaksana dengan kompetensi pemanfaatan Limbah B3 sebagai substitusi bahan bakar dengan pengendalian karakteristik, persiapan umpan, proses, emisi, dan residu."
 categoryIds: [2011]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:44:53+00:00'
+updatedDate: '2026-11-19T00:17:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Operator Pemanfaatan Limbah B3 sebagai Substitusi Bahan Bakar Jenjang Kualifikasi 3"

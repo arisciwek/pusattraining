@@ -7,8 +7,8 @@ slug: training-dasar-k3-teamwork-inhouse
 title: "Training Dasar K3 dan Teamwork Building"
 description: "Pelatihan dasar K3 yang menggabungkan pemahaman bahaya, perilaku aman, komunikasi, kerja sama tim dan tanggung jawab bersama."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:06:53+00:00'
+updatedDate: '2026-11-19T00:50:00+07:00'
 draft: false
 hero:
   title: "Training Dasar K3 dan Teamwork Building"

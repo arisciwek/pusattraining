@@ -9,7 +9,7 @@ description: "Program pembekalan kompetensi pemadaman kebakaran untuk lingkungan
 image: "https://pusattrainingk3.com/wp-content/uploads/2026/07/images-1.jpg"
 categoryIds: [2004]
 pubDate: '2023-07-27T08:57:16+00:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+updatedDate: '2026-11-19T00:05:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Fireman 1, Fireman 2, dan Fire Officer"

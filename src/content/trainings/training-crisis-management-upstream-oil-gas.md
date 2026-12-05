@@ -8,7 +8,7 @@ title: "Training Crisis Management of the Upstream Oil & Gas Operation"
 description: "Pelatihan manajemen krisis untuk operasi hulu migas yang membahas klasifikasi keadaan darurat dan krisis, koordinasi KKKS, komunikasi dengan SKK Migas, notifikasi, pelaporan, evakuasi, dan penanganan pemangku kepentingan."
 categoryIds: [2003]
 pubDate: '2018-12-11T08:26:18+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:26:00+07:00'
 draft: false
 trainingId: 3027
 image: "https://pusattrainingk3.com/wp-content/uploads/2022/02/baner-inhouse-training-baru.gif"

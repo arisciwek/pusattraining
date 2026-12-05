@@ -22,8 +22,8 @@ hero:
     - icon: '<path d="M12 3v18M3 12h18"></path><circle cx="12" cy="12" r="9"></circle>'
       label: "Elementary first aid"
 categoryIds: [2003]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:03:53+00:00'
+updatedDate: '2026-11-19T00:45:00+07:00'
 draft: false
 blocks:
   - type: training-detail-intro

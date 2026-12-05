@@ -6,7 +6,7 @@ slug: pelatihan-keselamatan-dan-kesehatan-kerja-rumah-sakit-siap-jalan-18-22-apr
 title: "Pelatihan K3 Rumah Sakit: Peran Pengelola K3RS dan Kompetensi yang Dibutuhkan"
 description: "Mengenal penerapan K3 Rumah Sakit, peran personel pengelola K3RS, risiko di fasilitas pelayanan kesehatan, serta materi dan persiapan mengikuti pelatihan K3RS."
 pubDate: '2019-03-12T04:35:12+00:00'
-updatedDate: '2026-11-18T00:00:00+07:00'
+updatedDate: '2026-11-18T00:07:00+07:00'
 author: "BETRACOM"
 category: "K3 Rumah Sakit"
 tags: ["K3 Rumah Sakit", "K3RS", "pelatihan K3 Rumah Sakit", "pengelola K3RS", "keselamatan fasilitas kesehatan", "manajemen risiko rumah sakit"]

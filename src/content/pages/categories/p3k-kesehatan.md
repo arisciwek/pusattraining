@@ -7,7 +7,7 @@ slug: p3k-kesehatan
 title: "P3K dan Kesiapsiagaan Medis"
 description: "Rumpun pelatihan pertolongan pertama dan kesiapsiagaan penanganan kondisi medis di tempat kerja."
 pubDate: '2015-01-22T04:59:02+00:00'
-updatedDate: '2026-11-16T00:00:00+07:00'
+updatedDate: '2026-11-16T00:11:00+07:00'
 draft: false
 blocks:
   - type: training-category

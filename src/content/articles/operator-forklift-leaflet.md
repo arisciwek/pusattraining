@@ -6,6 +6,7 @@ slug: operator-forklift
 title: "Mengenal Kompetensi Operator Forklift"
 description: "Tugas operator forklift, risiko pengoperasian, kompetensi keselamatan, pemeriksaan unit, dan layanan terkait lisensi operator."
 pubDate: '2019-08-15T06:49:53+00:00'
+updatedDate: '2019-08-15T06:49:53+00:00'
 author: "BETRACOM"
 category: "Operator K3"
 tags: ["Operator Forklift", "forklift", "SIO Forklift", "pesawat angkat dan angkut"]

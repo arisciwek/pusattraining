@@ -5,7 +5,8 @@ ulid: 01KCV510000000000000000004
 slug: ahli-k3-pesawat-angkat-angkut
 title: "Mengenal Ahli K3 Pesawat Angkat dan Angkut"
 description: "Peran Ahli K3 Pesawat Angkat dan Angkut dalam pengawasan keselamatan alat, kompetensi yang dibutuhkan, dan layanan administrasi lisensi terkait."
-pubDate: '2019-08-15T07:02:08+00:00'
+pubDate: '2019-08-15T07:03:08+00:00'
+updatedDate: '2019-08-15T07:03:08+00:00'
 author: "BETRACOM"
 category: "Keselamatan Pesawat Angkat dan Angkut"
 tags: ["Ahli K3 Pesawat Angkat dan Angkut", "PAA", "pesawat angkat dan angkut", "K3"]

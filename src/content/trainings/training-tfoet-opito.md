@@ -23,8 +23,8 @@ hero:
     - icon: '<path d="M4 20h16M6 16h12M8 12h8M10 8h4"></path>'
       label: "Firefighting, self-rescue, dan P3K"
 categoryIds: [2003]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:29:53+00:00'
+updatedDate: '2026-11-19T01:18:00+07:00'
 draft: false
 blocks:
   - type: training-detail-intro

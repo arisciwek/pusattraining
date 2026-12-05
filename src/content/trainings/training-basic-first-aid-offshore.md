@@ -23,8 +23,8 @@ hero:
     - icon: '<path d="M5 12h14M12 5l7 7-7 7"></path>'
       label: "Penanganan dan evakuasi korban"
 categoryIds: [2003]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2025-03-11T04:43:11+00:00'
+updatedDate: '2026-11-19T00:43:00+07:00'
 draft: false
 blocks:
   - type: training-detail-intro

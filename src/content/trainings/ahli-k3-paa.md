@@ -7,8 +7,8 @@ slug: ahli-k3-paa
 title: "Pelatihan Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut"
 description: "Pelatihan Ahli K3 PAA membekali peserta dengan kompetensi identifikasi bahaya, analisis stabilitas, pemeriksaan dan pengujian pesawat angkat dan angkut, pengujian tidak merusak, serta penyusunan laporan teknis."
 categoryIds: [2006]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2019-08-15T07:02:08+00:00'
+updatedDate: '2026-11-19T00:01:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut"

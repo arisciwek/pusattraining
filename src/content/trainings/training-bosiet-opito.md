@@ -24,7 +24,7 @@ hero:
       label: "Evakuasi dan survival di laut"
 categoryIds: [2003]
 pubDate: '2026-07-03T09:05:51+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:23:00+07:00'
 draft: false
 blocks:
   - type: training-detail-intro

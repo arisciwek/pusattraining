@@ -8,7 +8,7 @@ title: "Training Computer Forensics and Information Systems Auditing"
 description: "Pelatihan pengantar computer forensics dan audit sistem informasi yang membahas bukti digital, risiko sistem terkomputerisasi, kerangka hukum, respons dugaan fraud atau kejahatan komputer, serta metodologi audit TI."
 categoryIds: [2014]
 pubDate: '2018-12-11T08:45:26+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:24:00+07:00'
 draft: false
 image: "https://pusattrainingk3.com/wp-content/uploads/2022/02/baner-inhouse-training-baru.gif"
 hero:

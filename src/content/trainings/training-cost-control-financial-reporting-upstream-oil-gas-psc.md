@@ -8,7 +8,7 @@ title: "Training Cost Control and Financial Reporting of Upstream Oil & Gas unde
 description: "Pelatihan pengendalian biaya dan pelaporan keuangan operasi hulu migas dalam skema PSC, meliputi klasifikasi biaya, capital dan non-capital cost, AFE, accruals, operating cost, dan analisis laporan."
 categoryIds: [2014]
 pubDate: '2018-12-11T08:35:26+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:25:00+07:00'
 draft: false
 trainingId: 3035
 image: "https://pusattrainingk3.com/wp-content/uploads/2022/02/baner-inhouse-training-baru.gif"

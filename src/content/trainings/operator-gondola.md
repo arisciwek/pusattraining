@@ -8,7 +8,7 @@ title: "Operator Gondola"
 description: "Pelatihan Operator Gondola membekali peserta dengan pengetahuan dan keterampilan untuk memeriksa, menyiapkan, serta mengoperasikan gondola secara aman sesuai prosedur K3 dan ketentuan yang berlaku."
 categoryIds: [2006]
 pubDate: '2018-01-05T01:22:38+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:13:00+07:00'
 draft: false
 image: "https://pusattrainingk3.com/wp-content/uploads/2026/02/op-gondola-630x380.jpg"
 hero:

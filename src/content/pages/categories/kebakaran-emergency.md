@@ -7,7 +7,7 @@ slug: kebakaran-emergency
 title: "Kebakaran dan Tanggap Darurat"
 description: "Rumpun pelatihan pencegahan kebakaran, pemadaman, kesiapsiagaan, dan tanggap darurat."
 pubDate: '2015-01-19T07:55:04+00:00'
-updatedDate: '2026-11-16T00:00:00+07:00'
+updatedDate: '2026-11-16T00:08:00+07:00'
 draft: false
 blocks:
   - type: training-category

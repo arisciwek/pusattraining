@@ -8,7 +8,7 @@ title: "Pelatihan Ahli K3 Pesawat Tenaga dan Produksi"
 description: "Pelatihan Ahli K3 Pesawat Tenaga dan Produksi membahas kompetensi teknis untuk memahami, memeriksa, menganalisis, dan menguji pesawat tenaga dan produksi serta menyusun laporan sesuai ketentuan dan penunjukan yang berlaku."
 categoryIds: [2007]
 pubDate: '2020-01-31T03:59:58+00:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+updatedDate: '2026-11-19T00:02:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Ahli K3 Pesawat Tenaga dan Produksi"

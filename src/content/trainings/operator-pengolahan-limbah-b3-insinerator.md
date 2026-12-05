@@ -7,8 +7,8 @@ slug: operator-pengolahan-limbah-b3-insinerator
 title: "Pelatihan Operator Pengolahan Limbah B3 dengan Insinerator Jenjang Kualifikasi 3"
 description: "Pelatihan Operator Pengolahan Limbah B3 dengan Insinerator Jenjang Kualifikasi 3 membekali operator dan pelaksana dengan kompetensi pengoperasian insinerator dengan pengendalian umpan, pembakaran, emisi, residu, dan keselamatan operasi."
 categoryIds: [2011]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:47:53+00:00'
+updatedDate: '2026-11-19T00:21:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Operator Pengolahan Limbah B3 dengan Insinerator Jenjang Kualifikasi 3"

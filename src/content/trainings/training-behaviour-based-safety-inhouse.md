@@ -7,8 +7,8 @@ slug: training-behaviour-based-safety-inhouse
 title: "Training Behaviour Based Safety (BBS)"
 description: "Pelatihan BBS untuk memahami observasi perilaku kerja, feedback konstruktif, partisipasi pekerja, dan intervensi keselamatan."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:04:53+00:00'
+updatedDate: '2026-11-19T00:47:00+07:00'
 draft: false
 hero:
   title: "Training Behaviour Based Safety (BBS)"

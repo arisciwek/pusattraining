@@ -9,7 +9,7 @@ description: "Pembekalan Pengawas Operasional Madya (POM) Pertambangan untuk men
 image: "https://pusattrainingk3.com/wp-content/uploads/2026/07/images-1.jpg"
 categoryIds: [2003]
 pubDate: '2021-01-29T05:43:23+00:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+updatedDate: '2026-11-19T01:13:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Pengawas Operasional Madya (POM) Pertambangan"

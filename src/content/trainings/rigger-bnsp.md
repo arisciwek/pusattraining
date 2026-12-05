@@ -7,8 +7,8 @@ slug: rigger-bnsp
 title: "Pelatihan dan Sertifikasi Juru Ikat Beban (Rigger) BNSP"
 description: "Pelatihan dan Sertifikasi Juru Ikat Beban (Rigger) BNSP membekali peserta dengan kompetensi persiapan pengikatan, pemindahan beban, pemeriksaan alat bantu angkat, komunikasi aba-aba, dan pelaporan operasi rigging sesuai skema sertifikasi yang dipilih."
 categoryIds: [2006]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2019-03-13T07:08:24+00:00'
+updatedDate: '2026-11-19T00:31:00+07:00'
 draft: false
 hero:
   title: "Pelatihan dan Sertifikasi Juru Ikat Beban (Rigger) BNSP"

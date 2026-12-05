@@ -7,8 +7,8 @@ slug: operator-penyimpanan-limbah-b3
 title: "Pelatihan Operator Penyimpanan Limbah B3 Jenjang Kualifikasi 3"
 description: "Pelatihan Operator Penyimpanan Limbah B3 Jenjang Kualifikasi 3 membekali operator dan pelaksana dengan kompetensi pemilahan, pengemasan, pelabelan, penempatan, pemantauan, dan pencatatan Limbah B3."
 categoryIds: [2011]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:50:53+00:00'
+updatedDate: '2026-11-19T00:24:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Operator Penyimpanan Limbah B3 Jenjang Kualifikasi 3"

@@ -8,7 +8,7 @@ title: "Pelatihan Operator Crane Kemnaker RI"
 description: "Pelatihan Operator Crane Kemnaker RI membahas pengoperasian pesawat angkat secara aman, pengenalan jenis dan kapasitas crane, pemeriksaan peralatan, pengikatan serta komunikasi pengangkatan, dan pengendalian risiko sesuai ketentuan K3."
 categoryIds: [2006]
 pubDate: '2026-04-10T02:01:02+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:10:00+07:00'
 draft: false
 image: "https://pusattrainingk3.com/wp-content/uploads/2022/02/baner-inhouse-training-baru.gif"
 hero:

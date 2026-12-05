@@ -8,7 +8,7 @@ title: "Pelatihan Penanggung Jawab Pengendalian Pencemaran Air Limbah (PPPA)"
 description: "Pelatihan Penanggung Jawab Pengendalian Pencemaran Air Limbah (PPPA) membekali penanggung jawab, pengawas, dan personel manajerial pengendalian pencemaran air dengan pemahaman dan keterampilan identifikasi sumber pencemar, pengendalian dan pemantauan kualitas air limbah, serta evaluasi kinerja pengelolaan."
 categoryIds: [2011]
 pubDate: '2022-02-09T03:14:52+00:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+updatedDate: '2026-11-19T00:28:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Penanggung Jawab Pengendalian Pencemaran Air Limbah (PPPA)"

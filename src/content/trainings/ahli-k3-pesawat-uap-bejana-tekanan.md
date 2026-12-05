@@ -7,8 +7,8 @@ slug: ahli-k3-pesawat-uap-bejana-tekanan
 title: "Pelatihan Ahli K3 Bidang Pesawat Uap dan Bejana Tekanan"
 description: "Pelatihan Ahli K3 Bidang Pesawat Uap dan Bejana Tekanan membahas pengetahuan dan keterampilan teknis untuk memahami bahaya, menilai kondisi, serta melaksanakan pemeriksaan dan pengujian sesuai kompetensi dan penunjukan yang berlaku."
 categoryIds: [2007]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2018-09-19T06:30:19+00:00'
+updatedDate: '2026-11-19T00:03:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Ahli K3 Bidang Pesawat Uap dan Bejana Tekanan"

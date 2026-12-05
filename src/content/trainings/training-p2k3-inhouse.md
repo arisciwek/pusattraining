@@ -7,8 +7,8 @@ slug: training-p2k3-inhouse
 title: "Training P2K3 (Panitia Pembina Keselamatan dan Kesehatan Kerja)"
 description: "Pelatihan untuk memahami peran, fungsi, koordinasi, dan efektivitas P2K3 dalam mendukung penerapan K3 di perusahaan."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:24:53+00:00'
+updatedDate: '2026-11-19T01:10:00+07:00'
 draft: false
 hero:
   title: "Training P2K3 (Panitia Pembina Keselamatan dan Kesehatan Kerja)"

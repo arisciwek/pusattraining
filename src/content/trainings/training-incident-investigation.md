@@ -23,7 +23,7 @@ hero:
       label: "Rekomendasi dan pencegahan"
 categoryIds: [2001]
 pubDate: '2021-01-11T07:45:02+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:32:00+07:00'
 draft: false
 blocks:
   - type: training-detail-intro

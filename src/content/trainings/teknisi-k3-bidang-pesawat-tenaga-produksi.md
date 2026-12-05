@@ -8,7 +8,7 @@ title: "Pelatihan Teknisi K3 Bidang Pesawat Tenaga dan Produksi"
 description: "Pelatihan Teknisi K3 Bidang Pesawat Tenaga dan Produksi membahas keselamatan pemasangan, perakitan, pemeliharaan, perbaikan, perubahan, dan modifikasi peralatan pesawat tenaga dan produksi."
 categoryIds: [2007]
 pubDate: '2026-08-04T08:59:33+00:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+updatedDate: '2026-11-19T00:34:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Teknisi K3 Bidang Pesawat Tenaga dan Produksi"

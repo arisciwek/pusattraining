@@ -7,8 +7,8 @@ slug: training-audit-k3-inhouse
 title: "Training Audit K3 (Inhouse)"
 description: "Pelatihan audit K3 untuk memahami perencanaan, pelaksanaan, pencatatan temuan, evaluasi bukti dan tindak lanjut perbaikan di lingkungan kerja."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:00:53+00:00'
+updatedDate: '2026-11-19T00:41:00+07:00'
 draft: false
 hero:
   title: "Training Audit K3 (Inhouse)"

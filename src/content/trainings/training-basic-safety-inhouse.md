@@ -7,8 +7,8 @@ slug: training-basic-safety-inhouse
 title: "Training Basic Safety"
 description: "Pelatihan dasar keselamatan kerja untuk membangun pemahaman bahaya, prosedur kerja aman, dan tindakan pencegahan di tempat kerja."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:02:53+00:00'
+updatedDate: '2026-11-19T00:44:00+07:00'
 draft: false
 hero:
   title: "Training Basic Safety"

@@ -6,7 +6,7 @@ slug: ahli-k3-umum-jakarta-18-30-maret-2019
 title: "Pelatihan Ahli K3 Umum: Peran, Kompetensi, dan Angkatan Jakarta Maret 2019"
 description: "Mengenal peran Ahli K3 Umum dalam pengawasan K3 perusahaan, kompetensi yang dibutuhkan, ruang lingkup materi pelatihan, dan arsip angkatan Jakarta 18–30 Maret 2019."
 pubDate: '2019-03-13T02:17:44+00:00'
-updatedDate: '2026-11-18T00:00:00+07:00'
+updatedDate: '2026-11-18T00:02:00+07:00'
 author: "BETRACOM"
 category: "Pelatihan Ahli K3 Umum"
 tags: ["Ahli K3 Umum", "Pelatihan Ahli K3 Umum", "Ahli K3 Umum Jakarta", "sertifikasi Kemnaker", "kompetensi K3", "jadwal pelatihan K3 2019"]

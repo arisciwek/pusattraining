@@ -7,8 +7,8 @@ slug: training-lockout-tagout-loto-inhouse
 title: "Training Lockout Tagout (LOTO)"
 description: "Pelatihan pengendalian energi berbahaya sebelum pekerjaan pemeliharaan dan perbaikan."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:20:53+00:00'
+updatedDate: '2026-11-19T01:06:00+07:00'
 draft: false
 hero:
   title: "Training Lockout Tagout (LOTO)"

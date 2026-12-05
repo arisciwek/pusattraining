@@ -8,7 +8,7 @@ title: "Operator Boiler Tingkat 1"
 description: "Pelatihan Operator Boiler Tingkat 1 membekali calon operator dengan pemahaman pengoperasian pesawat uap, pemeriksaan perlengkapan keselamatan, pengendalian bahaya, dan tanggung jawab operator sesuai ketentuan K3 yang berlaku."
 categoryIds: [2007]
 pubDate: '2019-02-08T03:07:32+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:08:00+07:00'
 draft: false
 image: "https://pusattrainingk3.com/wp-content/uploads/2025/09/boiler-kelas-1.jpg"
 hero:

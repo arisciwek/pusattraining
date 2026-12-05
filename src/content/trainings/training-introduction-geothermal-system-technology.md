@@ -8,7 +8,7 @@ title: "Training Introduction to Geothermal System and Technology"
 description: "Pelatihan pengantar sistem panas bumi yang membahas konsep geothermal, karakteristik reservoir, komponen sistem hidrotermal, tahapan pengembangan proyek, teknologi pembangkitan listrik, dan pemanfaatan langsung energi panas bumi."
 categoryIds: [2011]
 pubDate: '2018-12-11T09:02:13+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:34:00+07:00'
 draft: false
 image: "https://pusattrainingk3.com/wp-content/uploads/2022/02/baner-inhouse-training-baru.gif"
 hero:

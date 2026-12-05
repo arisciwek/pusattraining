@@ -7,8 +7,8 @@ slug: manajer-pengolahan-limbah-b3
 title: "Pelatihan Manajer Pengolahan Limbah B3 Jenjang Kualifikasi 6"
 description: "Pelatihan Manajer Pengolahan Limbah B3 Jenjang Kualifikasi 6 membekali penanggung jawab dan pengawas dengan kompetensi perencanaan, pengendalian, evaluasi, dan pelaporan pengolahan Limbah B3."
 categoryIds: [2011]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:42:53+00:00'
+updatedDate: '2026-11-19T00:12:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Manajer Pengolahan Limbah B3 Jenjang Kualifikasi 6"

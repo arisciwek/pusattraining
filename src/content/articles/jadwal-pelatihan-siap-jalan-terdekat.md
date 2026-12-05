@@ -6,7 +6,7 @@ slug: jadwal-pelatihan-siap-jalan-terdekat
 title: "Jadwal Pelatihan K3 Siap Jalan Terdekat: Cara Memilih Program yang Tepat"
 description: "Pahami arti jadwal pelatihan K3 siap jalan, cara memilih program berdasarkan jabatan dan risiko pekerjaan, serta hal yang perlu dikonfirmasi sebelum mendaftar."
 pubDate: '2019-03-12T09:44:03+00:00'
-updatedDate: '2026-11-18T00:00:00+07:00'
+updatedDate: '2026-11-18T00:05:00+07:00'
 author: "BETRACOM"
 category: "Jadwal Pelatihan K3"
 tags: ["Jadwal Pelatihan K3", "Pelatihan K3", "Pelatihan Siap Jalan", "Sertifikasi K3", "Pelatihan Operator", "Pelatihan Ahli K3"]

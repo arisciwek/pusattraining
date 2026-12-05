@@ -7,8 +7,8 @@ slug: operator-pengambilan-contoh-uji-air-pcua
 title: "Pelatihan Operator Pengambilan Contoh Uji Air (PCUA)"
 description: "Pelatihan Operator Pengambilan Contoh Uji Air (PCUA) membekali petugas pengambilan contoh uji atau sampling air dengan pemahaman dan keterampilan perencanaan sampling, persiapan peralatan, pengambilan dan penanganan sampel, dokumentasi, serta jaminan mutu."
 categoryIds: [2011]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2024-12-23T04:27:57+00:00'
+updatedDate: '2026-11-19T00:20:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Operator Pengambilan Contoh Uji Air (PCUA)"

@@ -8,7 +8,7 @@ title: "Pelatihan Petugas Penyelamat (Rescuer) Ruang Terbatas (Confined Space)"
 description: "Pelatihan Petugas Penyelamat Ruang Terbatas membekali personel dengan pengetahuan dan keterampilan untuk mendukung respons darurat, komunikasi, evakuasi, serta penyelamatan korban pada pekerjaan di ruang terbatas."
 categoryIds: [2005]
 pubDate: '2026-05-20T04:42:48+00:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+updatedDate: '2026-11-19T01:12:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Petugas Penyelamat (Rescuer) Ruang Terbatas"

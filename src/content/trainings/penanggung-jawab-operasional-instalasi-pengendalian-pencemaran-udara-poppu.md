@@ -7,8 +7,8 @@ slug: penanggung-jawab-operasional-instalasi-pengendalian-pencemaran-udara-poppu
 title: "Pelatihan Penanggung Jawab Operasional Instalasi Pengendalian Pencemaran Udara (POPPU)"
 description: "Pelatihan Penanggung Jawab Operasional Instalasi Pengendalian Pencemaran Udara (POPPU) membekali operator instalasi pengendalian pencemaran udara dengan pemahaman dan keterampilan pengoperasian, pemantauan, dan perawatan peralatan pengendalian pencemaran udara dari emisi."
 categoryIds: [2011]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:51:53+00:00'
+updatedDate: '2026-11-19T00:25:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Penanggung Jawab Operasional Instalasi Pengendalian Pencemaran Udara (POPPU)"

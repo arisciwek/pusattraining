@@ -24,7 +24,7 @@ hero:
       label: "Evaluasi efektivitas program"
 categoryIds: [2001]
 pubDate: '2022-06-09T10:29:12+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:36:00+07:00'
 draft: false
 blocks:
   - type: training-detail-intro

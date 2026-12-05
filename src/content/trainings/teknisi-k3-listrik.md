@@ -8,7 +8,7 @@ title: "Pelatihan Teknisi K3 Listrik"
 description: "Pelatihan Teknisi K3 Listrik membahas keselamatan pemasangan, pengoperasian, pemeriksaan, dan pemeliharaan instalasi listrik, termasuk identifikasi bahaya, penggunaan alat ukur, pengujian, prosedur kerja aman, serta pertolongan pertama pada kecelakaan listrik."
 categoryIds: [2008]
 pubDate: '2025-12-23T03:57:30+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:15:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Teknisi K3 Listrik Sertifikasi Kemnaker RI"

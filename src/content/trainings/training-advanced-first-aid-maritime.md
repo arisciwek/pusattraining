@@ -22,8 +22,8 @@ hero:
     - icon: '<path d="M3 12h18M12 3v18"></path><path d="m7 7 10 10"></path>'
       label: "Koordinasi bantuan medis"
 categoryIds: [2003]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:56:53+00:00'
+updatedDate: '2026-11-19T00:37:00+07:00'
 draft: false
 blocks:
   - type: training-detail-intro

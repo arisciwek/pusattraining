@@ -6,7 +6,7 @@ slug: pelatihan-ahli-k3-listrik
 title: "Pelatihan Ahli K3 Listrik: Pengawasan Instalasi dan Keselamatan Pekerjaan Kelistrikan"
 description: "Pelajari peran Ahli K3 Listrik, pengawasan norma keselamatan instalasi, sistem proteksi, identifikasi bahaya, prosedur kerja aman, dan materi pelatihannya."
 pubDate: '2019-03-13T03:49:41+00:00'
-updatedDate: '2026-11-18T00:00:00+07:00'
+updatedDate: '2026-11-18T00:06:00+07:00'
 author: "BETRACOM"
 category: "K3 Listrik"
 tags: ["Ahli K3 Listrik", "pelatihan Ahli K3 Listrik", "K3 kelistrikan", "keselamatan instalasi listrik", "pengawasan K3 listrik", "Permenaker 12 Tahun 2015"]

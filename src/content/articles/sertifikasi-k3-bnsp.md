@@ -6,7 +6,7 @@ slug: sertifikasi-k3-bnsp
 title: "Sertifikasi K3 BNSP: Skema, Persyaratan, dan Proses Uji Kompetensi"
 description: "Panduan sertifikasi K3 BNSP untuk memahami peran LSP, skema kompetensi, persyaratan peserta, tahapan asesmen, serta cara memeriksa legalitas sertifikasi."
 pubDate: '2021-01-29T06:00:30+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:58:00+07:00'
 author: "BETRACOM Training"
 category: "Sertifikasi K3"
 tags: ["sertifikasi K3 BNSP", "sertifikat kompetensi K3", "LSP K3", "uji kompetensi K3", "pelatihan K3"]

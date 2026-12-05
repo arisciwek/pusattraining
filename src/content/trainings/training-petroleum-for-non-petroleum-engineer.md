@@ -8,7 +8,7 @@ title: "Training Petroleum for Non-Petroleum Engineer"
 description: "Pelatihan pengantar industri minyak dan gas serta aktivitas petroleum engineering bagi profesional non-petroleum, mencakup eksplorasi, reservoir, pemboran, evaluasi formasi, produksi, artificial lift, offshore technology, dan enhanced oil recovery."
 categoryIds: [2003]
 pubDate: '2020-03-06T07:46:12+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:42:00+07:00'
 draft: false
 image: "https://pusattrainingk3.com/wp-content/uploads/2022/02/baner-inhouse-training-baru.gif"
 hero:

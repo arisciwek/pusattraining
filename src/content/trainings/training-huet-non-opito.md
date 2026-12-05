@@ -23,8 +23,8 @@ hero:
     - icon: '<path d="M3 17h18M5 17l2-8h10l2 8"></path><path d="M8 5c1.5 1 2.5 1 4 0s2.5-1 4 0"></path>'
       label: "Dasar survival di laut"
 categoryIds: [2003]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:17:53+00:00'
+updatedDate: '2026-11-19T01:03:00+07:00'
 draft: false
 blocks:
   - type: training-detail-intro

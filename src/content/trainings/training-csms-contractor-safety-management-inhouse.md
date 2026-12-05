@@ -7,8 +7,8 @@ slug: training-csms-contractor-safety-management-inhouse
 title: "Training Contractor Safety Management System (CSMS)"
 description: "Pelatihan pengelolaan keselamatan kontraktor sepanjang siklus kontrak."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:05:53+00:00'
+updatedDate: '2026-11-19T00:49:00+07:00'
 draft: false
 hero:
   title: "Training Contractor Safety Management System (CSMS)"

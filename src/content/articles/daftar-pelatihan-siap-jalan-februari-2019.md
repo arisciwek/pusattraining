@@ -6,7 +6,7 @@ slug: daftar-pelatihan-siap-jalan-februari-2019
 title: "Daftar Pelatihan Siap Jalan Februari 2019"
 description: "Arsip jadwal pelatihan K3 BETRACOM pada Februari 2019, mencakup angkatan Operator Boiler Tingkat 1 dan Tingkat 2 beserta gambaran kompetensi dan pelatihannya."
 pubDate: '2019-02-08T11:13:03+00:00'
-updatedDate: '2026-11-18T00:00:00+07:00'
+updatedDate: '2026-11-18T00:03:00+07:00'
 author: "BETRACOM Training"
 category: "Arsip Jadwal Pelatihan K3"
 tags: ["daftar pelatihan Februari 2019", "jadwal pelatihan K3 2019", "training K3 siap jalan", "pelatihan operator boiler", "operator boiler tingkat 1", "operator boiler tingkat 2"]

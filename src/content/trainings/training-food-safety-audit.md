@@ -7,8 +7,8 @@ slug: training-food-safety-audit
 title: "Training Food Safety Audit"
 description: "Pelatihan audit keamanan pangan untuk menilai penerapan higiene, sanitasi, pengendalian bahaya, dokumentasi, dan kepatuhan proses pangan."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:13:53+00:00'
+updatedDate: '2026-11-19T00:58:00+07:00'
 draft: false
 hero:
   title: "Training Food Safety Audit"

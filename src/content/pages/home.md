@@ -7,7 +7,7 @@ slug: home
 title: Pusattraining — Temukan Program dan Jadwal Training
 description: Portal informasi program pengembangan kompetensi dan jadwal training dari berbagai bidang dan penyelenggara.
 pubDate: '2026-07-31T07:03:58+00:00'
-updatedDate: '2026-11-16T00:00:00+07:00'
+updatedDate: '2026-11-16T00:02:00+07:00'
 draft: false
 blocks:
   - type: home-hero

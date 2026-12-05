@@ -6,7 +6,7 @@ slug: jadwal-terdekat-ahli-k3-kimia
 title: "Jadwal Terdekat Ahli K3 Kimia: Cara Cek Angkatan dan Persyaratan"
 description: "Cari informasi jadwal terdekat Ahli K3 Kimia, cara memastikan ketersediaan angkatan, persyaratan peserta, materi pembinaan, dan proses pendaftaran melalui BETRACOM."
 pubDate: '2019-02-04T07:19:26+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:56:00+07:00'
 author: "BETRACOM Training"
 category: "Jadwal Pelatihan K3"
 tags: ["jadwal Ahli K3 Kimia", "jadwal pelatihan Ahli K3 Kimia", "pelatihan Ahli K3 Kimia", "sertifikasi Ahli K3 Kimia", "K3 bahan kimia"]

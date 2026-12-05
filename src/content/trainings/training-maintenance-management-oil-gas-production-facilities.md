@@ -8,7 +8,7 @@ title: "Training Maintenance Management of Oil & Gas Production Facilities"
 description: "Pelatihan pengelolaan pemeliharaan fasilitas produksi migas yang membahas integritas aset, keandalan peralatan, strategi maintenance, perencanaan pekerjaan, material, audit, dan pelaporan."
 categoryIds: [2003]
 pubDate: '2018-12-11T08:25:12+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:38:00+07:00'
 draft: false
 trainingId: 3027
 image: "https://pusattrainingk3.com/wp-content/uploads/2022/02/baner-inhouse-training-baru.gif"

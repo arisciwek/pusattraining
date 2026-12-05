@@ -8,7 +8,7 @@ title: "Pelatihan Operator Lift"
 description: "Pelatihan Operator Lift membahas tanggung jawab pengoperasian lift, pemeriksaan sebelum digunakan, perangkat keselamatan, prosedur operasi, perawatan harian, serta kesiapsiagaan ketika terjadi gangguan atau keadaan darurat."
 categoryIds: [2006]
 pubDate: '2019-10-11T03:33:50+00:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+updatedDate: '2026-11-19T00:14:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Operator Lift"

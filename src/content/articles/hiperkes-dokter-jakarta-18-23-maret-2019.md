@@ -6,7 +6,7 @@ slug: hiperkes-dokter-jakarta-18-23-maret-2019
 title: "Pelatihan Hiperkes Dokter: Peran Dokter Perusahaan dan Kompetensi Kesehatan Kerja"
 description: "Pelatihan Hiperkes Dokter membahas higiene perusahaan, ergonomi, pemeriksaan kesehatan kerja, pengendalian bahaya, dan pencegahan penyakit akibat kerja."
 pubDate: '2019-03-13T02:49:56+00:00'
-updatedDate: '2026-11-18T00:00:00+07:00'
+updatedDate: '2026-11-18T00:04:00+07:00'
 author: "BETRACOM"
 category: "Hiperkes"
 tags: ["Hiperkes Dokter", "pelatihan Hiperkes", "dokter perusahaan", "kesehatan kerja", "higiene perusahaan", "penyakit akibat kerja"]

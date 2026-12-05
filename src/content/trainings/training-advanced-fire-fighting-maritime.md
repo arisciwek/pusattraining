@@ -22,8 +22,8 @@ hero:
     - icon: '<path d="M4 5h16v14H4z"></path><path d="M8 9h8M8 13h5"></path>'
       label: "Inspeksi dan investigasi kebakaran"
 categoryIds: [2003]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:55:53+00:00'
+updatedDate: '2026-11-19T00:36:00+07:00'
 draft: false
 blocks:
   - type: training-detail-intro

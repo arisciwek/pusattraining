@@ -7,8 +7,8 @@ slug: operator-pemanfaatan-limbah-b3-substitusi-beton
 title: "Pelatihan Operator Pemanfaatan Limbah B3 sebagai Substitusi Bahan Baku Beton Siap Pakai Jenjang Kualifikasi 3"
 description: "Pelatihan Operator Pemanfaatan Limbah B3 sebagai Substitusi Bahan Baku Beton Siap Pakai Jenjang Kualifikasi 3 membekali operator dan pelaksana dengan kompetensi pemanfaatan Limbah B3 sebagai substitusi bahan baku beton dengan pengendalian karakteristik bahan, komposisi, mutu produk, dan residu."
 categoryIds: [2011]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:45:53+00:00'
+updatedDate: '2026-11-19T00:18:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Operator Pemanfaatan Limbah B3 sebagai Substitusi Bahan Baku Beton Siap Pakai Jenjang Kualifikasi 3"

@@ -7,8 +7,8 @@ slug: penanggung-jawab-operasional-pengolahan-air-limbah-popal
 title: "Pelatihan Penanggung Jawab Operasional Pengolahan Air Limbah (POPAL)"
 description: "Pelatihan Penanggung Jawab Operasional Pengolahan Air Limbah (POPAL) membekali operator/teknisi dan penanggung jawab operasional IPAL dengan pemahaman dan keterampilan pengoperasian dan perawatan IPAL, evaluasi kinerja, pemantauan kualitas air limbah, dan K3."
 categoryIds: [2011]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:52:53+00:00'
+updatedDate: '2026-11-19T00:26:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Penanggung Jawab Operasional Pengolahan Air Limbah (POPAL)"

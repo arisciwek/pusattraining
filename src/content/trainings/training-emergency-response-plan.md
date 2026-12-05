@@ -23,7 +23,7 @@ hero:
       label: "Diskusi, studi kasus, dan latihan"
 categoryIds: [2004]
 pubDate: '2024-06-03T11:06:54+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:29:00+07:00'
 draft: false
 blocks:
   - type: training-detail-intro

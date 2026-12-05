@@ -7,8 +7,8 @@ slug: training-manager-supervisor-hrd-health-safety
 title: "The Role of Manager, Supervisor & HRD Professional in Health & Safety"
 description: "Pelatihan peran manajer, supervisor dan HRD dalam kepemimpinan keselamatan, pengelolaan pekerja, komunikasi, pengendalian risiko dan budaya K3."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:21:53+00:00'
+updatedDate: '2026-11-19T01:07:00+07:00'
 draft: false
 hero:
   title: "The Role of Manager, Supervisor & HRD Professional in Health & Safety"

@@ -7,8 +7,8 @@ slug: training-defensive-driving-inhouse
 title: "Training Defensive Driving"
 description: "Pelatihan berkendara defensif untuk mengenali risiko jalan, menjaga jarak, mengantisipasi bahaya, dan mengambil keputusan aman."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:07:53+00:00'
+updatedDate: '2026-11-19T00:51:00+07:00'
 draft: false
 hero:
   title: "Training Defensive Driving"

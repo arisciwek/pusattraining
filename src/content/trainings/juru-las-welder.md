@@ -8,7 +8,7 @@ title: "Pelatihan Juru Las (Welder) SMAW dan GTAW"
 description: "Pelatihan Juru Las (Welder) SMAW dan GTAW mengembangkan pengetahuan dan keterampilan pengelasan melalui pemahaman proses, material, persiapan sambungan, posisi pengelasan, prosedur kerja, keselamatan, serta praktik pengelasan pelat dan pipa."
 categoryIds: [2009]
 pubDate: '2019-10-08T03:41:10+00:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+updatedDate: '2026-11-19T00:08:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Juru Las (Welder) SMAW dan GTAW"

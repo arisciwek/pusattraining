@@ -7,8 +7,8 @@ slug: damkar-kelas-b
 title: "Pemadam Kebakaran Kelas B"
 description: "Pelatihan Pemadam Kebakaran Kelas B membekali Ketua Regu dengan kompetensi pengawasan, manajemen, inspeksi, dan pengendalian risiko kebakaran di tempat kerja."
 categoryIds: [2004]
-pubDate: '2026-11-17T00:00:00+07:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2018-09-19T06:34:28+00:00'
+updatedDate: '2026-11-17T00:05:00+07:00'
 draft: false
 image: "https://pusattrainingk3.com/wp-content/uploads/2026/07/ChatGPT-Image-29-Jul-2026-094117.png"
 hero:

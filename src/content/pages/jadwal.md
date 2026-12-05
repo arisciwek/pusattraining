@@ -7,7 +7,7 @@ slug: jadwal
 title: Jadwal Training
 description: Telusuri informasi batch training berdasarkan tanggal, bidang, dan penyelenggara.
 pubDate: '2015-01-19T08:08:57+00:00'
-updatedDate: '2026-11-16T00:00:00+07:00'
+updatedDate: '2026-11-16T00:03:00+07:00'
 draft: false
 blocks:
   - type: schedule-index

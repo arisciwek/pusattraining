@@ -24,7 +24,7 @@ hero:
       label: "Keselamatan pekerjaan pengangkatan"
 categoryIds: [2003]
 pubDate: '2026-07-19T05:51:58+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:47:00+07:00'
 draft: false
 blocks:
   - type: training-detail-intro

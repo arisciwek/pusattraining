@@ -6,7 +6,7 @@ slug: jadwal-pelatihan-ak3-umum-terdekat-di-beberapa-kota
 title: "Jadwal Pelatihan AK3 Umum Terdekat di Beberapa Kota"
 description: "Mengenal program Ahli K3 Umum atau AK3 Umum, persiapan mengikuti pelatihan, dan pertimbangan memilih jadwal serta lokasi pembinaan pada konteks Februari 2019."
 pubDate: '2019-02-02T08:36:19+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:55:00+07:00'
 author: "BETRACOM"
 category: "Ahli K3 Umum"
 tags: ["AK3 Umum", "Ahli K3 Umum", "Jadwal Pelatihan K3", "Pelatihan Kemnaker", "Sertifikasi K3"]

@@ -7,8 +7,8 @@ slug: operator-pemanfaatan-limbah-b3-teknologi-peleburan
 title: "Pelatihan Operator Pemanfaatan Limbah B3 sebagai Bahan Baku dengan Teknologi Peleburan Jenjang Kualifikasi 3"
 description: "Pelatihan Operator Pemanfaatan Limbah B3 sebagai Bahan Baku dengan Teknologi Peleburan Jenjang Kualifikasi 3 membekali operator dan pelaksana dengan kompetensi pemanfaatan Limbah B3 sebagai bahan baku melalui peleburan dengan pengendalian bahan masuk, parameter proses, produk, dan residu."
 categoryIds: [2011]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:46:53+00:00'
+updatedDate: '2026-11-19T00:19:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Operator Pemanfaatan Limbah B3 sebagai Bahan Baku dengan Teknologi Peleburan Jenjang Kualifikasi 3"

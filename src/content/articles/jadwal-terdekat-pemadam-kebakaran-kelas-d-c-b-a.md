@@ -6,7 +6,7 @@ slug: jadwal-terdekat-pemadam-kebakaran-kelas-d-c-b-a
 title: "Jadwal Pelatihan Pemadam Kebakaran Kelas D, C, B, dan A"
 description: "Informasi jadwal pelatihan Damkar kelas D, C, B, dan A, urutan jenjang, persyaratan sertifikat sebelumnya, materi, serta cara memastikan ketersediaan paket terbaru."
 pubDate: '2019-02-04T07:41:58+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:57:00+07:00'
 author: "BETRACOM Training"
 category: "Jadwal Pelatihan K3"
 tags: ["jadwal pelatihan pemadam kebakaran", "jadwal Damkar", "pelatihan Damkar kelas D", "pelatihan Damkar kelas C", "pelatihan Damkar kelas B", "pelatihan Damkar kelas A", "paket Damkar DCBA", "sertifikasi pemadam kebakaran"]

@@ -8,7 +8,7 @@ title: "Pemadam Kebakaran Kelas D"
 description: "Pelatihan Damkar Kelas D untuk Petugas Pemadam, dengan pembelajaran teori dan praktik mengenai pencegahan kebakaran, sistem proteksi, serta prosedur darurat di tempat kerja."
 categoryIds: [2004]
 pubDate: '2018-09-19T06:32:09+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:07:00+07:00'
 draft: false
 image: "https://raw.githubusercontent.com/arisciwek/damkar/main/public/images/damkar-pemadaman-tradisional.webp"
 hero:

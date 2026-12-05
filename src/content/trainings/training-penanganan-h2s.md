@@ -24,7 +24,7 @@ hero:
       label: "Prinsip respons keadaan darurat"
 categoryIds: [2003]
 pubDate: '2025-04-09T08:05:07+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:41:00+07:00'
 draft: false
 blocks:
   - type: training-detail-intro

@@ -8,7 +8,7 @@ title: "Pelatihan Higiene Industri Madya (HIMA)"
 description: "Pelatihan Higiene Industri Madya (HIMA) membekali ahli higiene industri madya untuk mengorganisasikan manajemen higiene industri, melakukan penilaian risiko kesehatan, mengelola pemeriksaan dan investigasi, serta mengorganisasikan pengumpulan sampel higiene industri."
 categoryIds: [2010]
 pubDate: '2022-11-15T08:29:55+00:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+updatedDate: '2026-11-19T00:06:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Higiene Industri Madya (HIMA)"

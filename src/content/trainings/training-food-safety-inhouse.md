@@ -7,8 +7,8 @@ slug: training-food-safety-inhouse
 title: "Training Food Safety"
 description: "Pelatihan prinsip keamanan pangan, higiene personal, pencegahan kontaminasi, dan pengendalian proses penanganan pangan."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:14:53+00:00'
+updatedDate: '2026-11-19T00:59:00+07:00'
 draft: false
 hero:
   title: "Training Food Safety"

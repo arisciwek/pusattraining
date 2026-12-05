@@ -7,8 +7,8 @@ slug: training-fire-protection-pump-course
 title: "Fire Protection Pump Course"
 description: "Pelatihan sistem pompa proteksi kebakaran untuk memahami fungsi, operasi, pemeriksaan, pengujian, pemeliharaan, dan kesiapan sistem."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:11:53+00:00'
+updatedDate: '2026-11-19T00:55:00+07:00'
 draft: false
 hero:
   title: "Fire Protection Pump Course"

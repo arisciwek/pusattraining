@@ -7,8 +7,8 @@ slug: training-amdal-inhouse
 title: "Training AMDAL dan Pengelolaan Lingkungan"
 description: "Pelatihan pemahaman AMDAL, proses penilaian dampak, pengelolaan dan pemantauan lingkungan serta integrasi komitmen lingkungan dalam operasi."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:57:53+00:00'
+updatedDate: '2026-11-19T00:38:00+07:00'
 draft: false
 hero:
   title: "Training AMDAL dan Pengelolaan Lingkungan"

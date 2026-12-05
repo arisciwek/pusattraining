@@ -23,8 +23,8 @@ hero:
     - icon: '<path d="M4 20h16M7 20V9l5-5 5 5v11"></path>'
       label: "Praktik pemadaman api ringan"
 categoryIds: [2003]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:01:53+00:00'
+updatedDate: '2026-11-19T00:42:00+07:00'
 draft: false
 blocks:
   - type: training-detail-intro

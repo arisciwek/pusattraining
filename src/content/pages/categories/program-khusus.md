@@ -6,8 +6,8 @@ pageType: category
 slug: program-khusus
 title: "Program Khusus dan Sertifikasi"
 description: "Kelompok penelusuran sementara untuk program khusus yang belum tepat ditempatkan pada rumpun kompetensi lain."
-pubDate: '2026-11-16T00:00:00+07:00'
-updatedDate: '2026-11-16T00:00:00+07:00'
+pubDate: '2026-11-10T07:33:53+00:00'
+updatedDate: '2026-11-16T00:13:00+07:00'
 draft: false
 blocks:
   - type: training-category

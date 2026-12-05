@@ -8,7 +8,7 @@ title: "Pelatihan Ahli K3 Listrik"
 description: "Pelatihan Ahli K3 Listrik membahas pengawasan keselamatan instalasi dan pekerjaan kelistrikan, mulai dari persyaratan instalasi, sistem proteksi, identifikasi bahaya listrik, inspeksi, hingga prosedur kerja aman."
 categoryIds: [2008]
 pubDate: '2026-09-15T03:42:51+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:01:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Ahli K3 Listrik Sertifikasi Kemnaker RI"

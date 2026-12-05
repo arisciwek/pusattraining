@@ -6,7 +6,7 @@ slug: jadwal-pelatihan-ahli-k3-umum-terdekat-di-beberapa-kota
 title: "Jadwal Pelatihan Ahli K3 Umum Terdekat di Beberapa Kota"
 description: "Mengenal peran Ahli K3 Umum, kompetensi yang dibutuhkan, ruang lingkup pelatihan, dan informasi yang perlu diperhatikan saat mencari jadwal pelatihan di berbagai kota."
 pubDate: '2019-03-12T09:46:47+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:54:00+07:00'
 author: "BETRACOM"
 category: "Ahli K3 Umum"
 tags: ["Ahli K3 Umum", "Pelatihan Ahli K3 Umum", "Jadwal Pelatihan K3", "Sertifikasi K3", "Kemnaker"]

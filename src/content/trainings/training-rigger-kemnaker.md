@@ -9,7 +9,7 @@ description: "Pelatihan Rigger (Juru Ikat) Sertifikasi Kemnaker RI membekali ten
 image: "https://pusattrainingk3.com/wp-content/uploads/2026/07/pelatihan-rigger-betracom-630x380.jpeg"
 categoryIds: [2006]
 pubDate: '2026-07-19T06:29:25+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:46:00+07:00'
 draft: false
 trainingId: 3017
 hero:

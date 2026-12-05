@@ -7,8 +7,8 @@ slug: manager-sumber-daya-manusia
 title: "Pelatihan dan Sertifikasi Manager Sumber Daya Manusia (HR)"
 description: "Program pembekalan kompetensi Manager SDM untuk menyelaraskan strategi SDM dengan strategi organisasi, merancang struktur dan proses kerja, mengelola kebutuhan tenaga kerja, remunerasi, kinerja, pengembangan, suksesi, serta hubungan industrial."
 categoryIds: [2014]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:40:53+00:00'
+updatedDate: '2026-11-19T00:09:00+07:00'
 draft: false
 hero:
   title: "Pelatihan dan Sertifikasi Manager Sumber Daya Manusia (HR)"

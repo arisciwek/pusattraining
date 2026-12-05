@@ -7,8 +7,8 @@ slug: teknisi-k3-paa
 title: "Pelatihan Teknisi K3 Bidang Pesawat Angkat dan Pesawat Angkut"
 description: "Pelatihan Teknisi K3 PAA membekali personel teknik untuk melakukan pemasangan, perawatan, perbaikan, pemeriksaan, dan penyetelan pesawat angkat dan pesawat angkut sesuai prosedur K3 dan kompetensi bidangnya."
 categoryIds: [2006]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:54:53+00:00'
+updatedDate: '2026-11-19T00:35:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Teknisi K3 Bidang Pesawat Angkat dan Pesawat Angkut"

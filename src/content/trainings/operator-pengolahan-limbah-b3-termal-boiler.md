@@ -7,8 +7,8 @@ slug: operator-pengolahan-limbah-b3-termal-boiler
 title: "Pelatihan Operator Pengolahan Limbah B3 Melalui Proses Termal untuk Boiler Jenjang Kualifikasi 3"
 description: "Pelatihan Operator Pengolahan Limbah B3 Melalui Proses Termal untuk Boiler Jenjang Kualifikasi 3 membekali operator dan pelaksana dengan kompetensi pengolahan termal Limbah B3 pada sistem boiler dengan pengendalian umpan, parameter operasi, emisi, residu, dan keselamatan."
 categoryIds: [2011]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:48:53+00:00'
+updatedDate: '2026-11-19T00:22:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Operator Pengolahan Limbah B3 Melalui Proses Termal untuk Boiler Jenjang Kualifikasi 3"

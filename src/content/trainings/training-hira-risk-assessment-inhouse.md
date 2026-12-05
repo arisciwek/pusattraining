@@ -7,8 +7,8 @@ slug: training-hira-risk-assessment-inhouse
 title: "Training HIRA (Hazard Identification and Risk Assessment)"
 description: "Pelatihan identifikasi bahaya, penilaian risiko, prioritas, dan pengendalian risiko."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:16:53+00:00'
+updatedDate: '2026-11-19T01:02:00+07:00'
 draft: false
 hero:
   title: "Training HIRA (Hazard Identification and Risk Assessment)"

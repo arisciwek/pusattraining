@@ -7,8 +7,8 @@ slug: training-hazops-inhouse
 title: "Training HAZOPS (Hazard and Operability Study)"
 description: "Pelatihan HAZOPS untuk memahami analisis sistematis deviasi proses, penyebab, konsekuensi, safeguard, dan rekomendasi."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2025-01-09T07:49:04+00:00'
+updatedDate: '2026-11-19T01:01:00+07:00'
 draft: false
 hero:
   title: "Training HAZOPS (Hazard and Operability Study)"

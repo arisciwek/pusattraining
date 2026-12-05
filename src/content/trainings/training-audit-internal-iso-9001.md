@@ -7,8 +7,8 @@ slug: training-audit-internal-iso-9001
 title: "Training Audit Internal ISO 9001"
 description: "Pelatihan audit internal sistem manajemen mutu ISO 9001 untuk memahami kriteria audit, perencanaan, teknik pengumpulan bukti, pelaporan temuan dan tindak lanjut."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:59:53+00:00'
+updatedDate: '2026-11-19T00:40:00+07:00'
 draft: false
 hero:
   title: "Training Audit Internal ISO 9001"

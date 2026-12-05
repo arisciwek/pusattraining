@@ -6,8 +6,8 @@ pageType: category
 slug: ruang-terbatas
 title: "Ruang Terbatas dan Gas Berbahaya"
 description: "Rumpun pelatihan untuk pekerjaan di ruang terbatas, pengendalian bahaya atmosfer, dan kegiatan penyelamatan terkait."
-pubDate: '2026-05-20T04:42:48+00:00'
-updatedDate: '2026-11-16T00:00:00+07:00'
+pubDate: '2026-05-20T04:43:48+00:00'
+updatedDate: '2026-11-16T00:14:00+07:00'
 draft: false
 blocks:
   - type: training-category

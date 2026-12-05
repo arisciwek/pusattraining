@@ -8,7 +8,7 @@ title: "Pelatihan Petugas K3 Kimia"
 description: "Pelatihan Petugas K3 Kimia membekali personel perusahaan dengan pemahaman pengendalian bahan kimia berbahaya, prosedur kerja aman, penanganan kebocoran dan tumpahan, serta kesiapsiagaan keadaan darurat."
 categoryIds: [2013]
 pubDate: '2020-03-05T02:58:01+00:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+updatedDate: '2026-11-19T01:11:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Petugas K3 Kimia"

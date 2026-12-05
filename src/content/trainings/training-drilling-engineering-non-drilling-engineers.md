@@ -8,7 +8,7 @@ title: "Training Drilling Engineering for Non-Drilling Engineers"
 description: "Pelatihan pengenalan rekayasa dan operasi pemboran migas bagi profesional non-drilling, mencakup tahapan pemboran, rig, sistem utama, fluida, casing, cementing, well control, dan evaluasi formasi."
 categoryIds: [2014]
 pubDate: '2022-05-12T04:55:32+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:28:00+07:00'
 draft: false
 trainingId: 3038
 image: "https://pusattrainingk3.com/wp-content/uploads/2022/02/baner-inhouse-training-baru.gif"

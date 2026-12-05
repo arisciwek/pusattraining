@@ -24,7 +24,7 @@ hero:
       label: "Pelaporan dan perbaikan"
 categoryIds: [2001]
 pubDate: '2025-06-03T08:17:55+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:19:00+07:00'
 draft: false
 blocks:
   - type: training-detail-intro

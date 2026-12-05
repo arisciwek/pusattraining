@@ -8,7 +8,7 @@ title: "Pelatihan Operator Mesin Produksi dan Perkakas Kelas 2 (Manual)"
 description: "Pelatihan Operator Mesin Produksi dan Perkakas Kelas 2 (Manual) membahas pengoperasian aman mesin produksi dan perkakas dengan sistem kendali manual, pemeriksaan perlindungan mesin, pengendalian risiko, pemeliharaan dasar, dan penanganan gangguan."
 categoryIds: [2007]
 pubDate: '2025-12-09T07:50:42+00:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+updatedDate: '2026-11-19T00:16:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Operator Mesin Produksi dan Perkakas Kelas 2 (Manual)"

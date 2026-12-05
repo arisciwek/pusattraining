@@ -7,8 +7,8 @@ slug: penanggung-jawab-pemantauan-analisis-limbah-b3
 title: "Pelatihan Penanggung Jawab (Pengawas) Pemantauan dan Analisis Pengelolaan Limbah B3 (PLB3)"
 description: "Pelatihan Penanggung Jawab (Pengawas) Pemantauan dan Analisis Pengelolaan Limbah B3 (PLB3) membekali penanggung jawab dan pengawas pemantauan serta analisis pengelolaan Limbah B3 dengan pemahaman dan keterampilan identifikasi sumber Limbah B3, analisis, evaluasi hasil analisis, pengawasan, tanggap darurat, dan pengendalian risiko."
 categoryIds: [2011]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2021-02-05T03:57:38+00:00'
+updatedDate: '2026-11-19T00:27:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Penanggung Jawab (Pengawas) Pemantauan dan Analisis Pengelolaan Limbah B3 (PLB3)"

@@ -9,7 +9,7 @@ description: "Pelatihan TKPK Tingkat 2 merupakan pembinaan lanjutan bagi tenaga 
 image: "https://pusattrainingk3.com/wp-content/uploads/2026/03/tkpk2-1.jpg"
 categoryIds: [2002, 2015]
 pubDate: '2026-05-13T03:21:46+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:48:00+07:00'
 draft: false
 trainingId: 3004
 hero:

@@ -7,8 +7,8 @@ slug: penanggung-jawab-pengendalian-pencemaran-udara-pppu
 title: "Pelatihan Penanggung Jawab Pengendalian Pencemaran Udara (PPPU)"
 description: "Pelatihan Penanggung Jawab Pengendalian Pencemaran Udara (PPPU) membekali penanggung jawab, pengawas, dan personel manajerial pengendalian pencemaran udara dengan pemahaman dan keterampilan identifikasi sumber emisi, penilaian pencemaran, perencanaan pengendalian, pemantauan, dan evaluasi."
 categoryIds: [2011]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:53:53+00:00'
+updatedDate: '2026-11-19T00:29:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Penanggung Jawab Pengendalian Pencemaran Udara (PPPU)"

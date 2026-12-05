@@ -24,7 +24,7 @@ hero:
       label: "Pelaporan dan tindak lanjut"
 categoryIds: [2001]
 pubDate: '2023-01-03T07:58:45+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:18:00+07:00'
 draft: false
 blocks:
   - type: training-detail-intro

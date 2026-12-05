@@ -7,8 +7,8 @@ slug: training-emergency-planning-management-inhouse
 title: "Training Emergency Planning & Management"
 description: "Pelatihan perencanaan dan pengelolaan kesiapsiagaan darurat untuk mengembangkan skenario, koordinasi, sumber daya, komunikasi, latihan dan evaluasi."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:09:53+00:00'
+updatedDate: '2026-11-19T00:53:00+07:00'
 draft: false
 hero:
   title: "Training Emergency Planning & Management"

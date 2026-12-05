@@ -7,8 +7,8 @@ slug: training-jsa-safe-system-of-work-inhouse
 title: "Training Job Safety Analysis (JSA) & Safe System of Work"
 description: "Pelatihan penyusunan JSA dan sistem kerja aman untuk pekerjaan rutin maupun nonrutin."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:19:53+00:00'
+updatedDate: '2026-11-19T01:05:00+07:00'
 draft: false
 hero:
   title: "Training Job Safety Analysis (JSA) & Safe System of Work"

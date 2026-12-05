@@ -6,6 +6,7 @@ slug: jadwal-training-bnsp
 title: "Jadwal Training BNSP"
 description: "Informasi program pelatihan dan sertifikasi BNSP BETRACOM, bidang kompetensi, alur pendaftaran, dan cara memperoleh jadwal angkatan yang sesuai kebutuhan."
 pubDate: '2019-09-30T03:54:38+00:00'
+updatedDate: '2019-09-30T03:54:38+00:00'
 author: "BETRACOM"
 category: "Sertifikasi Kompetensi"
 tags: ["BNSP", "jadwal training BNSP", "sertifikasi kompetensi", "pelatihan"]

@@ -8,7 +8,7 @@ title: "Pelatihan dan Sertifikasi Ahli K3 Umum BNSP"
 description: "Program pembekalan kompetensi Ahli K3 Umum BNSP untuk memahami regulasi K3, mengelola risiko, mengawasi penerapan prosedur keselamatan, serta menyiapkan bukti kompetensi untuk asesmen oleh LSP berlisensi."
 categoryIds: [2001]
 pubDate: '2024-06-18T07:37:04+00:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+updatedDate: '2026-11-19T00:04:00+07:00'
 draft: false
 hero:
   title: "Pelatihan dan Sertifikasi Ahli K3 Umum BNSP"

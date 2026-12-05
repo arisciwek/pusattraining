@@ -6,7 +6,7 @@ slug: siap-jalan-pop-pertambangan-februari-2019-bandung-palangkaraya
 title: "Pelatihan POP Pertambangan Februari 2019 di Bandung dan Palangkaraya"
 description: "Mengenal peran Pengawas Operasional Pertama (POP) Pertambangan, tanggung jawab keselamatan, kompetensi pelatihan, dan konteks jadwal Februari 2019 di Bandung serta Palangkaraya."
 pubDate: '2019-01-30T07:39:49+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:59:00+07:00'
 author: "BETRACOM"
 category: "POP Pertambangan"
 tags: ["POP Pertambangan", "Pengawas Operasional Pertama", "Pelatihan POP", "Sertifikasi BNSP", "K3 Pertambangan", "Bandung", "Palangkaraya"]

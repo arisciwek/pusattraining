@@ -7,8 +7,8 @@ slug: training-shift-work-health-safety-risk-inhouse
 title: "Training Managing Health & Safety Risks of Shift Work"
 description: "Pelatihan mengelola risiko kesehatan dan keselamatan akibat kerja shift, kelelahan, tidur dan pengaturan kerja."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:27:53+00:00'
+updatedDate: '2026-11-19T01:16:00+07:00'
 draft: false
 hero:
   title: "Training Managing Health & Safety Risks of Shift Work"

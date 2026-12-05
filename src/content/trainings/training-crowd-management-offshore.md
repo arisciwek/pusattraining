@@ -23,8 +23,8 @@ hero:
     - icon: '<path d="M4 12h16M12 4v16"></path>'
       label: "Komunikasi keadaan darurat"
 categoryIds: [2003]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2024-07-10T03:43:09+00:00'
+updatedDate: '2026-11-19T00:48:00+07:00'
 draft: false
 blocks:
   - type: training-detail-intro

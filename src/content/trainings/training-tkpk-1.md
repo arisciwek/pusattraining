@@ -8,7 +8,7 @@ title: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 1 (TKPK 1)"
 description: "Pelatihan TKPK Tingkat 1 membekali tenaga kerja dengan kompetensi dasar bekerja pada ketinggian, termasuk penggunaan perlindungan jatuh, pergerakan pada struktur, dan penerapan prosedur kerja aman."
 categoryIds: [2002, 2015]
 pubDate: '2021-01-08T02:51:14+00:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+updatedDate: '2026-11-19T01:21:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Tenaga Kerja Pada Ketinggian Tingkat 1 (TKPK 1)"

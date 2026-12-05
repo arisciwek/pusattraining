@@ -8,7 +8,7 @@ title: "Ahli K3 Umum"
 description: "Pelatihan Ahli K3 Umum membahas prinsip K3, identifikasi bahaya, pengendalian risiko, serta peran personel K3 dalam mendukung penerapan keselamatan dan kesehatan kerja."
 categoryIds: [2001]
 pubDate: '2025-01-09T08:12:49+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:02:00+07:00'
 draft: false
 image: /images/training/ak3-umum.jpg
 hero:

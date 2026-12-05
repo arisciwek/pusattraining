@@ -8,7 +8,7 @@ title: "Pelatihan Teknisi K3 Perancah"
 description: "Pelatihan Teknisi K3 Perancah membahas pengetahuan dasar scaffolding, jenis dan komponen perancah, standar teknis, pemeriksaan, penilaian beban, prosedur pemasangan dan pembongkaran, serta pengendalian bahaya pekerjaan di ketinggian."
 categoryIds: [2002]
 pubDate: '2026-07-30T09:49:22+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:16:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Teknisi K3 Perancah Sertifikasi Kemnaker RI"

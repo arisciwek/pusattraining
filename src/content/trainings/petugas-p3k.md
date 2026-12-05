@@ -8,7 +8,7 @@ title: "Pelatihan Petugas P3K (First Aid)"
 description: "Pelatihan Petugas P3K membekali pekerja dengan pengetahuan dan keterampilan pertolongan pertama di tempat kerja, mulai dari dasar kesehatan kerja, penanganan kondisi darurat, resusitasi jantung paru, hingga evakuasi korban."
 categoryIds: [2012]
 pubDate: '2025-12-16T08:50:02+00:00'
-updatedDate: '2026-11-17T00:00:00+07:00'
+updatedDate: '2026-11-17T00:14:00+07:00'
 draft: false
 hero:
   title: "Pelatihan Petugas P3K (First Aid)"

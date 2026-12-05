@@ -7,8 +7,8 @@ slug: training-modern-safety-management
 title: "Training Modern Safety Management (MSM)"
 description: "Pelatihan manajemen keselamatan modern untuk membangun pendekatan sistematis, proaktif, dan berbasis risiko dalam pengelolaan keselamatan serta pencegahan kerugian."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T07:23:53+00:00'
+updatedDate: '2026-11-19T01:09:00+07:00'
 draft: false
 hero:
   title: "Training Modern Safety Management (MSM)"

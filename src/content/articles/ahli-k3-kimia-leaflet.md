@@ -6,6 +6,7 @@ slug: ahli-k3-kimia
 title: "Mengenal Ahli K3 Kimia"
 description: "Peran Ahli K3 Kimia dalam pengendalian bahaya bahan kimia di tempat kerja, kompetensi yang dibutuhkan, dan layanan administrasi lisensi terkait."
 pubDate: '2019-08-14T07:44:31+00:00'
+updatedDate: '2019-08-14T07:44:31+00:00'
 author: "BETRACOM"
 category: "K3 Kimia"
 tags: ["Ahli K3 Kimia", "K3 Kimia", "bahan kimia berbahaya", "keselamatan kerja"]

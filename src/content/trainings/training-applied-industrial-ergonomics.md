@@ -7,8 +7,8 @@ slug: training-applied-industrial-ergonomics
 title: "Applied Industrial Ergonomics"
 description: "Pelatihan ergonomi industri terapan untuk menganalisis tuntutan kerja, mengidentifikasi faktor risiko ergonomi, dan merancang perbaikan."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
-updatedDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2026-11-10T06:58:53+00:00'
+updatedDate: '2026-11-19T00:39:00+07:00'
 draft: false
 hero:
   title: "Applied Industrial Ergonomics"
