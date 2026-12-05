@@ -7,7 +7,7 @@ slug: pengoperasian-instalasi-pengelolaan-limbah-b3
 title: "Pelatihan Pengoperasian dan Instalasi Pengelolaan Limbah B3 (OPLB3)"
 description: "Pelatihan Pengoperasian dan Instalasi Pengelolaan Limbah B3 (OPLB3) membekali operator dan personel teknis pengelolaan Limbah B3 dengan pemahaman dan keterampilan pengoperasian fasilitas, pemanfaatan dan pengolahan, perawatan peralatan, serta keselamatan pengelolaan Limbah B3."
 categoryIds: [2011]
-pubDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2021-02-05T03:48:33+00:00'
 updatedDate: '2026-11-19T00:00:00+07:00'
 draft: false
 hero:

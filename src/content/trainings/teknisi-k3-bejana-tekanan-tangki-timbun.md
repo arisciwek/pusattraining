@@ -7,7 +7,7 @@ slug: teknisi-k3-bejana-tekanan-tangki-timbun
 title: "Pelatihan Teknisi K3 Bejana Tekanan dan Tangki Timbun"
 description: "Pelatihan Teknisi K3 Bejana Tekanan dan Tangki Timbun membahas keselamatan pemasangan, pemeliharaan, perbaikan, modifikasi, pengisian, pemeriksaan, dan penyetelan bejana tekanan serta tangki timbun sesuai ruang lingkup kewenangan teknisi."
 categoryIds: [2007]
-pubDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2025-12-16T08:19:27+00:00'
 updatedDate: '2026-11-19T00:00:00+07:00'
 draft: false
 hero:

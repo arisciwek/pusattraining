@@ -7,7 +7,7 @@ slug: operator-mesin-produksi-perkakas-kelas-1
 title: "Pelatihan Operator Mesin Produksi dan Perkakas Kelas 1 (Otomatis)"
 description: "Pelatihan Operator Mesin Produksi dan Perkakas Kelas 1 (Otomatis) membahas pengoperasian aman mesin produksi dan perkakas dengan sistem kendali otomatis, pemeriksaan perlindungan mesin, pengendalian risiko, pemeliharaan dasar, dan penanganan gangguan."
 categoryIds: [2007]
-pubDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2025-12-09T03:51:02+00:00'
 updatedDate: '2026-11-19T00:00:00+07:00'
 draft: false
 hero:

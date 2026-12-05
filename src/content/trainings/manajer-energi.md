@@ -7,7 +7,7 @@ slug: manajer-energi
 title: "Pelatihan dan Sertifikasi Manajer Energi"
 description: "Program pembekalan kompetensi Manajer Energi untuk merencanakan, menerapkan, mengevaluasi, dan meningkatkan kinerja energi organisasi sesuai SKKNI serta ketentuan manajemen energi yang berlaku."
 categoryIds: [2011]
-pubDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2024-10-10T10:08:18+00:00'
 updatedDate: '2026-11-19T00:00:00+07:00'
 draft: false
 hero:

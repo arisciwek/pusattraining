@@ -8,7 +8,7 @@ title: "Pelatihan Pengawas Operasional Madya (POM) Pertambangan"
 description: "Pembekalan Pengawas Operasional Madya (POM) Pertambangan untuk mengelola keselamatan dan lingkungan tambang, keadaan darurat, konservasi mineral dan batubara, serta pengawasan kaidah teknis, jasa pertambangan, dan standardisasi."
 image: "https://pusattrainingk3.com/wp-content/uploads/2026/07/images-1.jpg"
 categoryIds: [2003]
-pubDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2021-01-29T05:43:23+00:00'
 updatedDate: '2026-11-19T00:00:00+07:00'
 draft: false
 hero:

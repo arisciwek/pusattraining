@@ -7,7 +7,7 @@ slug: training-tkbt-2
 title: "Pelatihan Tenaga Kerja Bangunan Tinggi Tingkat 2 (TKBT 2)"
 description: "Pelatihan TKBT Tingkat 2 membekali tenaga kerja dengan pemahaman dan keterampilan bekerja aman pada bangunan tinggi, termasuk pengendalian bahaya jatuh, penggunaan perlindungan, dan prosedur kerja."
 categoryIds: [2002, 2015]
-pubDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2021-01-08T03:07:14+00:00'
 updatedDate: '2026-11-19T00:00:00+07:00'
 draft: false
 hero:

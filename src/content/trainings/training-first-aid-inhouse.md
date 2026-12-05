@@ -7,7 +7,7 @@ slug: training-first-aid-inhouse
 title: "Training First Aid (Inhouse)"
 description: "Pelatihan pertolongan pertama untuk mengenali kondisi darurat, memberikan respons awal yang aman, dan mengoordinasikan bantuan medis di tempat kerja."
 categoryIds: [2001]
-pubDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2025-03-11T04:43:11+00:00'
 updatedDate: '2026-11-19T00:00:00+07:00'
 draft: false
 hero:

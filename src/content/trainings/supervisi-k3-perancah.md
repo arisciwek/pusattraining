@@ -7,7 +7,7 @@ slug: supervisi-k3-perancah
 title: "Pelatihan Supervisi K3 Perancah"
 description: "Pelatihan Supervisi K3 Perancah membekali personel pengawas dengan pemahaman untuk merencanakan, mengawasi, memeriksa, dan mengendalikan pekerjaan perancah agar dilaksanakan sesuai persyaratan teknis dan keselamatan kerja."
 categoryIds: [2002]
-pubDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2019-09-19T07:35:14+00:00'
 updatedDate: '2026-11-19T00:00:00+07:00'
 draft: false
 hero:

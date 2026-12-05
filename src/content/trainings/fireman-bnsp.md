@@ -8,7 +8,7 @@ title: "Pelatihan Fireman 1, Fireman 2, dan Fire Officer"
 description: "Program pembekalan kompetensi pemadaman kebakaran untuk lingkungan industri dan migas, mencakup pencegahan kebakaran, teknik pemadaman, penggunaan peralatan, SCBA, penyelamatan, hingga pengelolaan sistem proteksi kebakaran sesuai jenjang."
 image: "https://pusattrainingk3.com/wp-content/uploads/2026/07/images-1.jpg"
 categoryIds: [2004]
-pubDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2023-07-27T08:57:16+00:00'
 updatedDate: '2026-11-19T00:00:00+07:00'
 draft: false
 hero:

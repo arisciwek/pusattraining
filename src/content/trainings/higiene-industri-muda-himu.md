@@ -7,7 +7,7 @@ slug: higiene-industri-muda-himu
 title: "Pelatihan Higiene Industri Muda (HIMU)"
 description: "Pelatihan Higiene Industri Muda (HIMU) membekali ahli higiene industri muda untuk melaksanakan program higiene industri, mengenali risiko kesehatan kerja, melakukan pengukuran dengan teknik sampling yang benar, serta mendukung promosi kesehatan."
 categoryIds: [2010]
-pubDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2024-11-26T07:43:43+00:00'
 updatedDate: '2026-11-19T00:00:00+07:00'
 draft: false
 hero:

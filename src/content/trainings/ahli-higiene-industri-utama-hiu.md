@@ -7,7 +7,7 @@ slug: ahli-higiene-industri-utama-hiu
 title: "Pelatihan Ahli Higiene Industri Utama (HIU)"
 description: "Pelatihan Ahli Higiene Industri Utama (HIU) membekali ahli higiene industri utama untuk mengevaluasi dan memverifikasi program higiene industri, hasil pengukuran dan pengendalian pajanan, tren analisis sampel, serta efektivitas program pengendalian risiko kesehatan."
 categoryIds: [2010]
-pubDate: '2026-11-19T00:00:00+07:00'
+pubDate: '2022-11-16T05:26:16+00:00'
 updatedDate: '2026-11-19T00:00:00+07:00'
 draft: false
 hero:
