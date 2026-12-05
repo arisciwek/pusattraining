@@ -23,7 +23,7 @@ hero:
     - icon: '<path d="M4 4h16v16H4z"></path><path d="M8 12h8M12 8v8"></path>'
       label: "Perlengkapan pernapasan darurat"
 categoryIds: [2003]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2025-07-30T08:10:03+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 trainingId: 3016

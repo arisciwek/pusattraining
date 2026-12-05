@@ -23,7 +23,7 @@ hero:
     - icon: '<path d="M12 2v20M2 12h20"></path><circle cx="12" cy="12" r="9"></circle>'
       label: "Simulasi respons awal dan P3K"
 categoryIds: [2004, 2012]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2022-05-09T09:39:17+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 blocks:

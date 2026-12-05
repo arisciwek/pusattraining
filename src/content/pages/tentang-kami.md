@@ -6,7 +6,7 @@ pageType: standard
 slug: tentang
 title: Tentang Pusat Training
 description: Mengenal Pusat Training dan PT Betracom Gemilang Nusa sebagai pengelola layanan pelatihan, sertifikasi, dan konsultasi K3 / HSE.
-pubDate: '2026-11-16T00:00:00+07:00'
+pubDate: '2022-09-01T13:26:16+00:00'
 updatedDate: '2026-11-18T00:00:00+07:00'
 draft: false
 ---

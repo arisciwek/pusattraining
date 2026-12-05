@@ -8,7 +8,7 @@ title: "Pelatihan Rigger (Juru Ikat) Sertifikasi Kemnaker RI"
 description: "Pelatihan Rigger (Juru Ikat) Sertifikasi Kemnaker RI membekali tenaga kerja dengan pengetahuan dan keterampilan pengikatan beban yang aman, pemilihan alat bantu angkat, pemeriksaan tali kawat baja, serta metode kerja rigging sesuai ketentuan K3."
 image: "https://pusattrainingk3.com/wp-content/uploads/2026/07/pelatihan-rigger-betracom-630x380.jpeg"
 categoryIds: [2006]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2026-07-19T06:29:25+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 trainingId: 3017

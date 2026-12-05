@@ -7,7 +7,7 @@ slug: damkar-kelas-c
 title: "Pemadam Kebakaran Kelas C"
 description: "Pelatihan Pemadam Kebakaran Kelas C membekali Petugas Madya dengan kompetensi pencegahan kebakaran, pemeriksaan sarana proteksi, evakuasi, dan respons keadaan darurat."
 categoryIds: [2004]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2018-10-13T09:25:13+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 image: "https://pusattrainingk3.com/wp-content/uploads/2026/07/ChatGPT-Image-29-Jul-2026-094117.png"

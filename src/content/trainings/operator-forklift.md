@@ -7,7 +7,7 @@ slug: operator-forklift
 title: "Pelatihan Operator Forklift Kemnaker RI"
 description: "Pelatihan Operator Forklift membekali tenaga kerja dengan pengetahuan dan keterampilan untuk mengoperasikan forklift secara aman, memahami kapasitas dan stabilitas beban, serta melakukan pemeriksaan peralatan sesuai ketentuan K3 pesawat angkat dan angkut."
 categoryIds: [2006]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2025-04-21T02:50:59+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 image: "https://pusattrainingk3.com/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-12-at-12.06.36.jpeg"

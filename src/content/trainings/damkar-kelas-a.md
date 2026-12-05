@@ -7,7 +7,7 @@ slug: damkar-kelas-a
 title: "Pemadam Kebakaran Kelas A"
 description: "Pelatihan Pemadam Kebakaran Kelas A mempersiapkan tenaga ahli K3 untuk merencanakan, menilai risiko, mengevaluasi, dan mengaudit sistem proteksi kebakaran di tempat kerja."
 categoryIds: [2004]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2018-01-04T14:11:14+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 image: "https://pusattrainingk3.com/wp-content/uploads/2026/07/ChatGPT-Image-29-Jul-2026-094117.png"

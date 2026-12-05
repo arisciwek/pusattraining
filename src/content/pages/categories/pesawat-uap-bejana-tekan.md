@@ -6,7 +6,7 @@ pageType: category
 slug: pesawat-uap-bejana-tekan
 title: "Pelatihan Pesawat Uap, Bejana Tekan, dan Pesawat Produksi"
 description: "Temukan program pelatihan K3 untuk operator pesawat uap atau boiler serta kompetensi terkait bejana tekan dan pesawat tenaga produksi. Pilih program sesuai jenis, kapasitas, dan konfigurasi peralatan di tempat kerja."
-pubDate: '2026-11-16T00:00:00+07:00'
+pubDate: '2025-12-09T03:51:02+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 blocks:

@@ -22,7 +22,7 @@ hero:
     - icon: '<path d="M4 19V5M4 19h16"></path><path d="m7 15 4-4 3 2 5-6"></path>'
       label: "Rekomendasi dan pencegahan"
 categoryIds: [2001]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2021-01-11T07:45:02+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 blocks:

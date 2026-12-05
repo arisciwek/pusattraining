@@ -6,7 +6,7 @@ pageType: category
 slug: k3-listrik
 title: "K3 Listrik dan Kelistrikan"
 description: "Rumpun pelatihan keselamatan instalasi, pekerjaan, dan kompetensi kelistrikan."
-pubDate: '2026-11-16T00:00:00+07:00'
+pubDate: '2021-01-21T07:14:14+00:00'
 updatedDate: '2026-11-16T00:00:00+07:00'
 draft: false
 blocks:

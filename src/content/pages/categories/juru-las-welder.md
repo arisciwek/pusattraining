@@ -6,7 +6,7 @@ pageType: category
 slug: juru-las-welder
 title: "Pelatihan Juru Las (Welder)"
 description: "Informasi pelatihan dan sertifikasi kompetensi juru las untuk proses SMAW dan GTAW, termasuk pemahaman prosedur pengelasan, keselamatan kerja, serta praktik pengelasan pelat dan pipa."
-pubDate: '2026-11-16T00:00:00+07:00'
+pubDate: '2026-05-06T06:50:10+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 blocks:

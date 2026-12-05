@@ -6,7 +6,7 @@ serviceSlug: perpanjang-sio-forklift
 slug: perpanjang-sio-forklift
 title: "Jasa Perpanjangan SIO Forklift"
 description: "Layanan pendampingan administrasi perpanjangan Lisensi K3 atau SIO Operator Forklift, termasuk pemeriksaan kelengkapan dokumen dan konsultasi proses pengajuan sesuai ketentuan yang berlaku."
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2026-07-16T08:01:09+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 hero:

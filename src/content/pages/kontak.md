@@ -6,7 +6,7 @@ pageType: standard
 slug: kontak
 title: Hubungi Pusat Training
 description: Butuh informasi program, jadwal, persyaratan, atau pendaftaran pelatihan? Hubungi tim Pusat Training melalui Tiara.
-pubDate: '2026-11-16T00:00:00+07:00'
+pubDate: '2022-08-06T04:37:03+00:00'
 updatedDate: '2026-11-18T00:00:00+07:00'
 draft: false
 ---

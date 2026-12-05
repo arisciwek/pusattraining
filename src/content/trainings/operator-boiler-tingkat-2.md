@@ -7,7 +7,7 @@ slug: operator-boiler-tingkat-2
 title: "Operator Boiler Tingkat 2"
 description: "Pelatihan Operator Boiler Tingkat 2 membekali calon operator dengan pengetahuan dan keterampilan untuk mengoperasikan pesawat uap secara aman pada instalasi yang membutuhkan kualifikasi operator kelas II."
 categoryIds: [2007]
-pubDate: '2026-11-16T00:00:00+07:00'
+pubDate: '2019-02-08T03:08:42+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 image: "https://pusattrainingk3.com/wp-content/uploads/2025/09/boiler-kelas-1.jpg"

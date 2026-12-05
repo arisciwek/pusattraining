@@ -6,7 +6,7 @@ pageType: category
 slug: lingkungan-energi
 title: "Lingkungan dan Energi"
 description: "Rumpun pelatihan pengelolaan lingkungan, limbah, dan efisiensi atau manajemen energi."
-pubDate: '2026-11-16T00:00:00+07:00'
+pubDate: '2022-02-09T07:02:39+00:00'
 updatedDate: '2026-11-16T00:00:00+07:00'
 draft: false
 blocks:

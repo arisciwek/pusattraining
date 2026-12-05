@@ -7,7 +7,7 @@ slug: ahli-k3-kimia
 title: "Pelatihan Ahli K3 Kimia"
 description: "Pelatihan Ahli K3 Kimia membahas regulasi K3 kimia, identifikasi dan pengendalian bahaya bahan kimia berbahaya, toksikologi, pemantauan paparan, penyimpanan, penanganan, serta kesiapsiagaan darurat di tempat kerja."
 categoryIds: [2013]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2026-09-15T08:41:48+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 hero:

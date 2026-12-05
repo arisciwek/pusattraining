@@ -7,7 +7,7 @@ slug: training-psc-financial-aspect
 title: "Training PSC Financial Aspect"
 description: "Pelatihan aspek keuangan Production Sharing Contract pada industri hulu migas, meliputi prinsip PSC, aktivitas eksplorasi hingga produksi, lifting-sharing, accounting procedure, fiscal terms, WP&B, AFE, FQR, dan keekonomian POD."
 categoryIds: [2014]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2018-12-11T08:48:35+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 trainingId: 3035

@@ -8,7 +8,7 @@ title: "Pelatihan Pengawas Operasional Pertama (POP) Pertambangan"
 description: "Pelatihan Pengawas Operasional Pertama (POP) Pertambangan membekali calon pengawas lini pertama dengan kompetensi pengawasan operasional, keselamatan pertambangan, pengendalian risiko, inspeksi, investigasi kecelakaan, dan tanggung jawab pengawas di area kerja tambang."
 image: "https://pusattrainingk3.com/wp-content/uploads/2026/07/images-1.jpg"
 categoryIds: [2003]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2018-09-19T06:30:36+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 hero:

@@ -6,7 +6,7 @@ pageType: category
 slug: operator-alat-berat
 title: "Operator Alat Berat dan Pesawat Angkat"
 description: "Rumpun pelatihan kompetensi operator peralatan kerja, alat berat, dan pesawat angkat."
-pubDate: '2026-11-16T00:00:00+07:00'
+pubDate: '2025-04-21T02:19:10+00:00'
 updatedDate: '2026-11-16T00:00:00+07:00'
 draft: false
 blocks:

@@ -23,7 +23,7 @@ hero:
     - icon: '<path d="M12 2 20 6v6c0 5-8 10-8 10S4 17 4 12V6Z"></path><path d="m8 12 3 3 5-6"></path>'
       label: "Keselamatan pekerjaan pengangkatan"
 categoryIds: [2003]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2026-07-19T05:51:58+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 blocks:

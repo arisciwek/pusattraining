@@ -7,7 +7,7 @@ slug: training-k3-rumah-sakit
 title: "Pelatihan K3 Rumah Sakit (K3RS)"
 description: "Pelatihan K3 Rumah Sakit membahas pengendalian risiko keselamatan dan kesehatan kerja di fasilitas pelayanan kesehatan, termasuk infeksi, bahan berbahaya, limbah medis, peralatan, kebakaran, keadaan darurat, dan manajemen risiko."
 categoryIds: [2012]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2019-08-02T03:18:03+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 trainingId: 3034

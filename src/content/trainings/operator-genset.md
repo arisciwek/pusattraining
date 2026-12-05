@@ -7,7 +7,7 @@ slug: operator-genset
 title: "Pelatihan Operator Genset (Diesel) Kemnaker RI"
 description: "Pelatihan Operator Genset (Diesel) Kemnaker RI membekali operator dengan pemahaman motor diesel, sistem kelistrikan, pemeriksaan, pemeliharaan, troubleshooting, dan pengendalian risiko saat mengoperasikan generator set."
 categoryIds: [2007]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2026-09-15T01:27:43+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 image: "https://pusattrainingk3.com/wp-content/uploads/2026/07/Operator-Genset.jpeg"

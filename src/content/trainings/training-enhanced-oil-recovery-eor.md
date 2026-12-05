@@ -7,7 +7,7 @@ slug: training-enhanced-oil-recovery-eor
 title: "Training Enhanced Oil Recovery (EOR): Methods, Concepts and Mechanisms"
 description: "Pelatihan metode Enhanced Oil Recovery yang membahas karakteristik reservoir, mekanisme peningkatan perolehan minyak, screening metode EOR, proses thermal, gas, kimia, dan evaluasi penerapannya."
 categoryIds: [2003]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2018-12-11T08:36:55+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 trainingId: 3027

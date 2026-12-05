@@ -7,7 +7,7 @@ slug: bekerja-pada-ketinggian
 title: "Pelatihan Bekerja Pada Ketinggian – Sertifikasi Kemnaker RI"
 description: "Informasi pelatihan bekerja pada ketinggian bersertifikasi Kemnaker RI, mencakup jalur Tenaga Kerja Pada Ketinggian (TKPK) dan Tenaga Kerja Bangunan Tinggi (TKBT), metode blended, persyaratan, serta praktik keselamatan."
 image: "https://pusattrainingk3.com/wp-content/uploads/2026/07/tkbt2new.jpg"
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2015-01-19T08:33:52+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 blocks:

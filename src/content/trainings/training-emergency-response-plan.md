@@ -22,7 +22,7 @@ hero:
     - icon: '<rect x="2" y="3" width="20" height="14" rx="2"></rect><path d="M8 21h8M12 17v4"></path>'
       label: "Diskusi, studi kasus, dan latihan"
 categoryIds: [2004]
-pubDate: '2026-11-16T00:00:00+07:00'
+pubDate: '2024-06-03T11:06:54+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 blocks:

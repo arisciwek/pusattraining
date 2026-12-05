@@ -6,7 +6,7 @@ pageType: category
 slug: k3-kimia-risiko-proses
 title: "K3 Kimia dan Risiko Proses"
 description: "Rumpun pelatihan pengendalian bahaya bahan kimia dan pengelolaan risiko proses."
-pubDate: '2026-11-16T00:00:00+07:00'
+pubDate: '2025-01-09T07:49:04+00:00'
 updatedDate: '2026-11-16T00:00:00+07:00'
 draft: false
 blocks:

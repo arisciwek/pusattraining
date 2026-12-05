@@ -8,7 +8,7 @@ title: "Teknisi K3 Ruang Terbatas"
 description: "Teknisi K3 Ruang Terbatas membahas identifikasi bahaya, pengendalian risiko, izin masuk, pengujian atmosfer, isolasi energi, dan penerapan prosedur K3 sesuai Permenaker Nomor 11 Tahun 2023."
 image: "https://raw.githubusercontent.com/arisciwek/confinedspace/main/public/images/galeri-pelatihan-1.webp"
 categoryIds: [2005]
-pubDate: '2026-11-16T00:00:00+07:00'
+pubDate: '2019-03-15T06:39:23+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 hero:

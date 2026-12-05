@@ -8,7 +8,7 @@ title: "Pelatihan Ahli Muda K3 Konstruksi"
 description: "Pelatihan Ahli Muda K3 Konstruksi membekali personel proyek dengan kompetensi untuk mengenali bahaya, mengendalikan risiko, melakukan inspeksi, dan mendukung penerapan keselamatan kerja pada proyek konstruksi."
 image: "https://pusattrainingk3.com/wp-content/uploads/2025/09/konstruksi-scaled.jpg"
 categoryIds: [2002]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2018-04-18T04:17:26+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 hero:

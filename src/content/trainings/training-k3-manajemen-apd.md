@@ -23,7 +23,7 @@ hero:
     - icon: '<circle cx="12" cy="12" r="9"></circle><path d="M8 12h8M12 8v8"></path>'
       label: "Evaluasi efektivitas program"
 categoryIds: [2001]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2022-06-09T10:29:12+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 blocks:

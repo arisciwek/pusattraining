@@ -7,7 +7,7 @@ slug: training-psc-cost-recovery-mechanism
 title: "Training PSC Cost Recovery Mechanism dan Perpajakan Hulu Migas"
 description: "Pelatihan untuk memahami kerangka Production Sharing Contract, cost recovery, pembebanan biaya operasi, perhitungan bagi hasil, serta aspek perpajakan kegiatan usaha hulu minyak dan gas bumi."
 categoryIds: [2014]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2018-12-11T07:58:38+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 trainingId: 3027

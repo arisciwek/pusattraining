@@ -8,7 +8,7 @@ title: "Pelatihan K3 Migas (Operator dan Pengawas)"
 description: "Pelatihan K3 Migas membahas penerapan keselamatan dan kesehatan kerja pada kegiatan minyak dan gas bumi, mulai dari pengendalian bahaya, penggunaan APD, proteksi kebakaran, pengujian gas, hingga inspeksi dan pengawasan keselamatan."
 image: "https://pusattrainingk3.com/wp-content/uploads/2022/02/baner-inhouse-training-baru.gif"
 categoryIds: [2003]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2018-09-21T14:30:02+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 trainingId: 3016

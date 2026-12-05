@@ -6,7 +6,7 @@ pageType: standard
 slug: pelatihan
 title: Katalog Pelatihan
 description: Jelajahi kategori dan program pelatihan K3 berdasarkan bidang kompetensi.
-pubDate: '2026-11-16T00:00:00+07:00'
+pubDate: '2015-01-20T06:32:21+00:00'
 updatedDate: '2026-11-16T00:00:00+07:00'
 draft: false
 blocks:

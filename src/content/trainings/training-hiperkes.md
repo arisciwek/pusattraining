@@ -7,7 +7,7 @@ slug: training-hiperkes
 title: "Pelatihan Hiperkes Dokter dan Paramedis"
 description: "Pelatihan Hiperkes membekali dokter dan tenaga paramedis dengan pemahaman higiene perusahaan, ergonomi, kesehatan kerja, pengendalian bahaya, serta pencegahan penyakit akibat kerja."
 categoryIds: [2012]
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2018-08-21T03:11:54+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 hero:

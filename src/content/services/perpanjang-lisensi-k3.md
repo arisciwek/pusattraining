@@ -6,7 +6,7 @@ serviceSlug: perpanjang-lisensi-k3
 slug: perpanjang-lisensi-k3
 title: "Jasa Perpanjangan dan Mutasi Lisensi K3, SIO, dan SKP"
 description: "Pendampingan administrasi perpanjangan dan mutasi Lisensi K3, SIO operator, serta Surat Keputusan Penunjukan (SKP) Ahli K3 untuk tenaga ahli, petugas, teknisi, dan operator."
-pubDate: '2026-11-17T00:00:00+07:00'
+pubDate: '2026-07-20T07:12:50+00:00'
 updatedDate: '2026-11-17T00:00:00+07:00'
 draft: false
 hero:
