@@ -41,6 +41,9 @@ jobs:
       - name: Test schedule sitemap metadata
         run: npm run test:schedules:sitemap
 
+      - name: Test canonical site URL resolution
+        run: npm run test:site-url
+
       - name: Type and content checks
         run: npm run check
 

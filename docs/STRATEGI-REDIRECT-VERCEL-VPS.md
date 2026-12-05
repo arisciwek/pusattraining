@@ -7,8 +7,8 @@
 ## Kondisi saat ini (fresh)
 
 - **`vercel.json` (root):** `trailingSlash: true`, `redirects: []` — siap menampung aturan redirect **path relatif** (berlaku di host/domain tempat deploy: `.lan`, staging, Vercel, maupun production).
-- **`public/.htaccess` (Apache/cPanel/VPS):** pola damkar — `ErrorDocument 404`, MIME/kompresi/cache/header keamanan, normalisasi `/index.html` → `/` (301, relatif ke host), dan **kanonisasi host hanya untuk produksi** `https://pusattrainingk3.com` (tanpa `www`, paksa https). Domain `.lan`/staging **tidak** dipaksa ke domain produksi. Bagian redirect path legacy masih placeholder (belum ada aturan).
-- **`astro.config.mjs`:** `site` dari `SITE_URL` → `VERCEL_PROJECT_PRODUCTION_URL` → fallback `https://pusattrainingk3.com`; `trailingSlash: 'always'`, `build.format: 'directory'`, sitemap aktif. Build staging dapat memakai `SITE_URL=http://<domain>.lan`.
+- **`public/.htaccess` (Apache/cPanel/VPS):** pola damkar — `ErrorDocument 404`, MIME/kompresi/cache/header keamanan, normalisasi `/index.html` → `/` (301, relatif ke host), dan **kanonisasi host hanya untuk produksi** `https://www.pusattrainingk3.com` (paksa `www` + https). Domain `.lan`/staging **tidak** dipaksa ke domain produksi. Bagian redirect path legacy masih placeholder (belum ada aturan).
+- **`astro.config.mjs`:** `site` dari `SITE_URL` → `VERCEL_PROJECT_PRODUCTION_URL` → fallback `https://www.pusattrainingk3.com`; `trailingSlash: 'always'`, `build.format: 'directory'`, sitemap aktif. Build staging dapat memakai `SITE_URL=http://<domain>.lan`; tanpa env, build produksi memakai domain kanonis sehingga sitemap tidak pernah memakai `.lan`.
 - **Mapping legacy:** `docs/MASTER-LEGACY-URL-MAPPING.csv` (572 URL: 136 page, 436 post) masih `NOT_REVIEWED` → **belum ada** keputusan `REDIRECT` dengan `new_url` terverifikasi yang boleh diekspor/diaktifkan.
 - **Sitemap build (saat ini):** `dist/sitemap-index.xml` + `dist/sitemap-0.xml` (28 URL kanonis situs baru). `docs/` menyimpan snapshot sitemap legacy (`sitemap.xml`, `page-sitemap.xml`, `post-sitemap.xml`) sebagai referensi inventaris.
 

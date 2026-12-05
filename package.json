@@ -20,7 +20,8 @@
     "test:schedules:generate": "node --test scripts/generate-schedule-frontmatter.test.mjs",
     "test:schedules:mappings": "node --test scripts/schedule-mapping-config.test.mjs",
     "test:schedules:routing": "node --test scripts/schedule-routing.test.mjs",
-    "test:schedules:sitemap": "node --test scripts/sitemap-lastmod.test.mjs"
+    "test:schedules:sitemap": "node --test scripts/sitemap-lastmod.test.mjs",
+    "test:site-url": "node --test scripts/site-url.test.mjs"
   },
   "overrides": {
     "astro": "7.4.0",

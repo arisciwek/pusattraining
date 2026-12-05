@@ -2,12 +2,10 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import { buildScheduleLastmodMap } from './scripts/sitemap-lastmod.mjs';
+import { resolveSiteUrl } from './scripts/site-url.mjs';
 import { remarkSiteTokens } from './src/lib/site-tokens.ts';
 
-const vercelProductionUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-const siteUrl =
-  process.env.SITE_URL ||
-  (vercelProductionUrl ? `https://${vercelProductionUrl}` : 'https://pusattrainingk3.com');
+const siteUrl = resolveSiteUrl();
 const scheduleLastmodByPath = await buildScheduleLastmodMap(new URL('./src/content/', import.meta.url));
 
 // https://astro.build/config
