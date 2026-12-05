@@ -150,5 +150,6 @@
   RewriteRule ^training-teknisi-k3-bidang-bejana-tekanan-tangki-timbun/?$ /pelatihan/pesawat-uap-bejana-tekan/ [R=301,L]
   RewriteRule ^training-teknisi-k3-bidang-pesawat-angkat-dan-angkut/?$ /pelatihan/operator-alat-berat/ [R=301,L]
   RewriteRule ^training-teknisi-k3-bidang-pesawat-tenaga-produksi/?$ /pelatihan/pesawat-uap-bejana-tekan/ [R=301,L]
+  RewriteRule ^wp-content/uploads/2024/02/BSS-2-1024x1024\.jpeg/?$ /images/training/training-bosiet-huet-basic-sea-survival/bosiet-huet-basic-sea-survival.webp [R=301,L]
   # END LEGACY REDIRECTS
 </IfModule>

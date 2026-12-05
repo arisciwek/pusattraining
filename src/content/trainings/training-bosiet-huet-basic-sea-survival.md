@@ -6,7 +6,7 @@ trainingSlug: training-bosiet-huet-basic-sea-survival
 slug: training-bosiet-huet-basic-sea-survival
 title: "Pelatihan BOSIET, HUET, dan Basic Sea Survival"
 description: "Pelatihan BOSIET, HUET, dan Basic Sea Survival membekali personel offshore dengan pemahaman keselamatan helikopter, evakuasi darurat, pertolongan pertama, pemadaman kebakaran dasar, serta keterampilan bertahan hidup dan penyelamatan di laut."
-image: "https://betracomtraining.com/wp-content/uploads/2024/02/BSS-2-1024x1024.jpeg"
+image: "/images/training/training-bosiet-huet-basic-sea-survival/bosiet-huet-basic-sea-survival.webp"
 hero:
   title: "Pelatihan BOSIET, HUET, dan Basic Sea Survival"
   imageAlt: "Materi dan praktik pelatihan Basic Sea Survival dengan peserta menggunakan life jacket di kolam latihan"
